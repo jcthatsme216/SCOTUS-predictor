@@ -1,0 +1,2290 @@
+CASE: Abitron Austria GmbH v. Hetronic Int'l, Inc.
+DATE FILED: 2023-06-29
+CLUSTER ID: 10049659
+============================================================
+
+============================================================
+COMBINED OPINION
+============================================================
+PRELIMINARY PRINT
+
+Volume 600 U. S. Part 1
+
+Pages 412–446
+
+OFFICIAL REPORTS
+
+OF
+
+THE SUPREME COURT
+
+June 29, 2023
+
+Page Proof Pending Publication
+
+REBECCA A. WOMELDORF
+
+reporter of decisions
+
+NOTICE: This preliminary print is subject to formal revision before
+
+the bound volume is published. Users are requested to notify the Reporter
+
+of Decisions, Supreme Court of the United States, Washington, D.C. 20543,
+
+pio@supremecourt.gov, of any typographical or other formal errors.
+412
+
+OCTOBER TERM, 2022
+
+Syllabus
+
+ABITRON AUSTRIA GmbH et al. v. HETRONIC
+
+INTERNATIONAL, INC.
+certiorari to the united states court of appeals for
+
+the tenth circuit
+
+No. 21–1043. Argued March 21, 2023—Decided June 29, 2023
+This case requires the Court to decide the foreign reach of
+
+15 U. S. C.
+
+§ 1114  (1)(a) and § 1125(a)(1), two provisions of the Lanham Act that pro-
+
+hibit trademark infringement. The case concerns a trademark dispute
+
+between Hetronic (a U. S. company) and six foreign parties (collectively
+
+Abitron). Hetronic manufactures remote controls for construction
+
+equipment. Abitron, once a licensed distributor for Hetronic, claimed
+
+ownership of the rights to much of Hetronic&#x27;s intellectual property and
+
+began employing Hetronic&#x27;s marks on products it sold.
+
+Hetronic sued Abitron in the Western District of Oklahoma for trade-
+
+mark violations under two related provisions of the Lanham Act, both
+
+of which prohibit the unauthorized use in commerce of protected marks
+
+when, inter alia, that use is likely to cause confusion. See §§ 1114(1)(a),
+Page Proof Pending Publication
+
+1125(a)(1). Hetronic sought damages for Abitron&#x27;s infringing acts
+
+worldwide. Abitron argued that Hetronic sought an impermissible ex-
+
+traterritorial application of the Lanham Act. The District Court re-
+
+jected Abitron&#x27;s argument, and a jury later awarded Hetronic approxi-
+
+mately $96 million in damages related to Abitron&#x27;s global employment
+
+of Hetronic&#x27;s marks. The District Court also entered a permanent in-
+
+junction preventing Abitron from using Hetronic&#x27;s marks anywhere in
+
+the world. On appeal, the Tenth Circuit narrowed the injunction, but
+
+otherwise affrmed the judgment, concluding that the Lanham Act ex-
+
+tended to “all of [Abitron&#x27;s] foreign infringing conduct.”
+Held: Applying the presumption against extraterritoriality, § 1114(1)(a)
+ and § 1125(a)(1) of the Lanham Act are not extraterritorial and extend
+ only to claims where the infringing use in commerce is domestic.
+ Pp. 417–428.
+
+(a) The presumption against extraterritoriality refects the longstand-
+ ing principle “that legislation of Congress, unless a contrary intent ap-
+ pears, is meant to apply only within the territorial jurisdiction of the
+ United States.” Morrison v. National Australia Bank Ltd.,
+
+561 U. S.
+ 247, 255
+
+. The presumption “serves to avoid the international discord
+ that can result when U. S. law is applied to conduct in foreign countries”
+ and refects the “commonsense notion that Congress generally legislates
+ with domestic concerns in mind.” RJR Nabisco, Inc. v. European
+ Community,
+
+579 U. S. 325
+
+, 335–336.
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+413
+
+Syllabus
+
+Applying the presumption involves a two-step framework, which asks
+ at step one whether the statute is extraterritorial. This step turns on
+ whether “Congress has affrmatively and unmistakably instructed that”
+ the provision at issue should “apply to foreign conduct.” Id., at 335.
+ If Congress has provided such an instruction, then the provision is ex-
+ traterritorial. If not, then the provision is not extraterritorial and step
+ two applies. That step resolves whether a suit seeks a (permissible)
+ domestic or (impermissible) foreign application of the provision. That
+ determination requires courts to identify the “focus” of congressional
+ concern underlying the provision at issue, id., at 336, and then “as[k]
+ whether the conduct relevant to that focus occurred in United States
+ territory,” WesternGeco LLC v. ION Geophysical Corp., 585 U. S.
+ –––, –––. Thus, to prove that a claim involves a domestic application of
+ a statute, “plaintiffs must establish that `the conduct relevant to the
+ statute&#x27;s focus occurred in the United States.&#x27; ” Nestlé USA, Inc. v.
+ Doe, 593 U. S. –––, ––– (emphasis added). Step two is designed to apply
+ the presumption to claims that involve both domestic and foreign con-
+ duct, separating the activity that matters from the activity that does
+ not. After all, the Court has long recognized that the presumption
+ would be meaningless if any domestic conduct could defeat it. See
+ Morrison,
+
+561 U. S., at 266
+
+. Pp. 417–419.
+Page Proof Pending Publication
+
+(b) Neither provision at issue provides an express statement of extra-
+ territorial application or any other clear indication that it is one of the
+ “rare” provisions that nonetheless applies abroad. Both simply pro-
+ hibit the use “in commerce” of protected trademarks when that use “is
+ likely to cause confusion.” §§ 1114(1)(a), 1125(a)(1). Hetronic main-
+ tains that the Lanham Act&#x27;s defnition of “commerce”—“all commerce
+ which may lawfully be regulated by Congress,” § 1127—rebuts the pre-
+ sumption against extraterritoriality. But this Court&#x27;s repeated holding
+ that “ `even statutes . . . that expressly refer to “foreign commerce&#x27; ”
+ when defning “commerce” are not extraterritorial, Morrison, 561 U. S.,
+ at 262–263, dooms Hetronic&#x27;s arguments. Pp. 419–421.
+
+(c) Because § 1114(1)(a) and § 1125(a)(1) are not extraterritorial, the
+ Court must consider at step two when claims involve “domestic” applica-
+ tions of these provisions. Under the proper test, the ultimate question
+ regarding permissible domestic application turns on the location of the
+ conduct relevant to the focus of the statutory provisions. But much of
+ the parties&#x27; dispute in this case misses this critical point and centers on
+ the “focus” of the relevant provisions without regard to the “conduct
+ relevant to that focus.” WesternGeco, 585 U. S., at –––. Abitron con-
+ tends that § 1114(1)(a) and § 1125(a)(1) focus on preventing infringing
+ use of trademarks, while Hetronic argues that they focus both on pro-
+ tecting the goodwill of mark owners and on preventing consumer confu-
+ sion. The United States as amicus curiae argues that the provisions
+414
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Syllabus
+
+focus only on likely consumer confusion. The parties all seek support
+
+for their positions in Steele v. Bulova Watch Co.,
+
+344 U. S. 280
+
+, but be-
+
+cause Steele implicated both domestic conduct and a likelihood of domes-
+
+tic confusion, Steele does not answer which one determines the domestic
+
+applications of the provisions here.
+
+The ultimate question regarding permissible domestic application
+
+turns on the location of the conduct relevant to the focus. See, e. g.,
+
+RJR Nabisco, 579 U. S., at 337. And the conduct relevant to any focus
+
+the parties have proffered is infringing use in commerce, as defned
+
+by the Act. This conclusion follows from the text and context of both
+
+provisions. Both provisions prohibit the unauthorized “use in com-
+
+merce” of a protected trademark when that use “is likely to cause confu-
+
+sion.” In other words, Congress proscribed the use of a mark in com-
+
+merce under certain conditions. This conduct, to be sure, must create
+
+a suffcient risk of confusion, but confusion is not a separate re-
+
+quirement; rather, it is simply a necessary characteristic of an offending
+
+use. Because Congress has premised liability on a specifc action (a
+
+particular sort of use in commerce), that specifc action would be the
+
+conduct relevant to any focus on offer today. WesternGeco, 585 U. S.,
+
+at ––– – –––.
+
+In sum, § 1114(1)(a) and § 1125(a)(1) are not extraterritorial, and “use
+Page Proof Pending Publication
+
+in commerce” provides the dividing line between foreign and domestic
+
+applications of these provisions. The proceedings below were not in
+
+accord with this understanding of extraterritoriality. Pp. 421–423, 428.
+
+10 F. 4th 1016  , vacated and remanded.
+
+Alito, J., delivered the opinion of the Court, in which Thomas, Gor-
+such, Kavanaugh, and Jackson, JJ., joined. Jackson, J., fled a concur-
+ring opinion, post, p. 429. Sotomayor, J., fled an opinion concurring in
+the judgment, in which Roberts, C. J., and Kagan and Barrett, JJ.,
+joined, post, p. 432.
+
+Lucas M. Walker argued the cause for petitioners. With
+him on the briefs were Jeffrey A. Lamken, Elizabeth Clarke,
+Lauren F. Dayton, Ryan Yeh, Anton J. Rupert, and Geren
+T. Steiner.
+
+Masha G. Hansford argued the cause for the United States
+as amicus curiae urging vacatur. With her on the brief
+were Solicitor General Prelogar, Principal Deputy Assist-
+ant Attorney General Boynton, Deputy Solicitor General
+Stewart, Daniel Tenny, and Joseph F. Busa.
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+415
+
+Opinion of the Court
+
+Matthew S. Hellman argued the cause for respondent.
+With him on the brief were Lauren J. Hartz, Debbie L. Ber-
+man, Gianni P. Servodidio, and Samuel R. Fulkerson.*
+
+Justice Alito delivered the opinion of the Court.
+
+This case requires us to decide the foreign reach of
+
+15
+U. S. C. § 1114  (1)(a) and § 1125(a)(1), two provisions of the
+Lanham Act that prohibit trademark infringement. Apply-
+ing the presumption against extraterritoriality, we hold that
+these provisions are not extraterritorial and that they ex-
+tend only to claims where the claimed infringing use in com-
+merce is domestic.
+
+I
+
+This case concerns a trademark dispute between a United
+States company (Hetronic International, Inc.) and six foreign
+parties (fve companies and one individual (collectively Abi-
+tron)).1 Hetronic manufactures radio remote controls for
+Page Proof Pending Publication
+construction equipment. It sells and services these prod-
+ucts, which employ “a distinctive black-and-yellow color
+
+*Briefs of amici curiae urging reversal were fled for the International
+Trademark Association by Lawrence K. Nodine; for Three Intellectual
+Property Law Professors by Timothy R. Holbrook, pro se; for Louis Pah-
+low by Paul F. Enzinna; and for Guido Westkamp by William J. Cooper.
+
+Briefs of amici curiae urging affrmance were fled for the American
+Bar Association by Deborah Enix-Ross, Megan K. Bannigan, Carl Micar-
+elli, Dale Cendali, Travis R. Wimberly, and Giulio E. Yaquinto; and for
+Stussy, Inc., by John R. Sommer.
+
+Briefs of amici curiae were fled for the American Intellectual Property
+Law Association by Richard S. Stockton; for the European Commission
+on Behalf of the European Union by Neil A. F. Popović and Valerie E.
+Alter; for the Federal Circuit Bar Association by Michael Franzinger; for
+German Law Professors by John Lee Shepherd, Jr., and John Gary May-
+nard III; for the Intellectual Property Owners Association by Theodore
+H. Davis, Jr., and Susan A. Russell; and for William S. Dodge by Michael
+R. Dreeben.
+
+1
+
+The foreign companies are Abitron Germany GmbH, Abitron Austria
+GmbH, Hetronic Germany GmbH, Hydronic-Steuersysteme GmbH, and
+ABI Holding GmbH.
+416
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+scheme to distinguish them from those of its competitors,”
+in more than 45 countries.
+
+10 F. 4th 1016  , 1024 (CA10 2021)
+(case below).
+
+Abitron originally operated as a licensed distributor for
+Hetronic, but it later concluded that it held the rights to
+much of Hetronic&#x27;s intellectual property, including the marks
+on the products at issue in this suit. After reverse engi-
+neering Hetronic&#x27;s products, Abitron began to sell Hetronic-
+branded products that incorporated parts sourced from third
+parties. Abitron mostly sold its products in Europe, but it
+also made some direct sales into the United States.
+
+Hetronic sued Abitron in the Western District of Okla-
+homa for, as relevant here, trademark violations under two
+related provisions of the Lanham Act. First, it invoked
+§ 1114(1)(a), which prohibits the unauthorized “use in com-
+merce [of] any reproduction . . . of a registered mark in con-
+nection with the sale, offering for sale, distribution, or adver-
+Page Proof Pending Publication
+tising of any goods or services” when “such use is likely to
+cause confusion.” Hetronic also invoked § 1125(a)(1), which
+prohibits the “us[e] in commerce” of a protected mark,
+whether registered or not, that “is likely to cause confusion.”
+Hetronic sought damages under these provisions for Abi-
+tron&#x27;s infringing acts worldwide.
+
+Throughout the proceedings below, Abitron argued that
+Hetronic sought an impermissible extraterritorial applica-
+tion of the Lanham Act. But the District Court rejected
+this argument, and a jury later awarded Hetronic approxi-
+mately $96 million in damages related to Abitron&#x27;s global
+employment of Hetronic&#x27;s marks. This amount thus in-
+cluded damages from Abitron&#x27;s direct sales to consumers in
+the United States, its foreign sales of products for which the
+foreign buyers designated the United States as the ultimate
+destination, and its foreign sales of products that did not end
+up in the United States. The District Court later entered a
+permanent injunction preventing Abitron from using the
+marks anywhere in the world. On appeal, the Tenth Circuit
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+417
+
+Opinion of the Court
+
+narrowed the injunction to cover only certain countries but
+otherwise affrmed the judgment. It concluded that the
+Lanham Act extended to “all of [Abitron&#x27;s] foreign infringing
+conduct” because the “impacts within the United States
+[were] of a suffcient character and magnitude as would give
+the United States a reasonably strong interest in the litiga-
+tion.” 10 F. 4th, at 1046.
+
+We granted certiorari to resolve a Circuit split over the
+extraterritorial reach of the Lanham Act. 598 U. S. –––
+(2023).
+
+II
+
+A
+
+“It is a `longstanding principle of American law “that leg-
+islation of Congress, unless a contrary intent appears, is
+meant to apply only within the territorial jurisdiction of the
+United States.” &#x27; ” Morrison v. National Australia Bank
+Ltd.,
+
+561 U. S. 247, 255
+
+(2010). We have repeatedly ex-
+Page Proof Pending Publication
+plained that this principle, which we call the presumption
+against extraterritoriality, refers to a “presumption against
+application to conduct in the territory of another sovereign.”
+Kiobel v. Royal Dutch Petroleum Co.,
+
+569 U. S. 108, 119
+
+(2013) (citing Morrison,
+
+561 U. S., at 265
+
+). In other words,
+exclusively “ `[f]oreign conduct is generally the domain of
+foreign law.&#x27; ” Microsoft Corp. v. AT&T Corp.,
+
+550 U. S. 437,
+455
+
+(2007) (alteration omitted). The presumption “serves to
+avoid the international discord that can result when U. S. law
+is applied to conduct in foreign countries” and refects the
+“ `commonsense notion that Congress generally legislates
+with domestic concerns in mind.&#x27; ” RJR Nabisco, Inc. v.
+European Community,
+
+579 U. S. 325
+
+, 335–336 (2016).
+
+Applying the presumption against extraterritoriality in-
+volves “a two-step framework.”
+
+Id., at 337
+
+. At step one,
+we determine whether a provision is extraterritorial, and
+that determination turns on whether “Congress has affrma-
+tively and unmistakably instructed that” the provision at
+418
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+issue should “apply to foreign conduct.”
+
+Id., at 335, 337
+
+; ac-
+cord, Kiobel,
+
+569 U. S., at 117
+
+(asking whether Congress “in-
+tends federal law to apply to conduct occurring abroad”);
+Nestlé USA, Inc. v. Doe, 593 U. S. –––, ––– (2021). If Con-
+gress has provided an unmistakable instruction that the pro-
+vision is extraterritorial, then claims alleging exclusively
+foreign conduct may proceed, subject to “the limits Congress
+has (or has not) imposed on the statute&#x27;s foreign application.”
+RJR Nabisco, 579 U. S., at 337–338.
+
+If a provision is not extraterritorial, we move to step two,
+which resolves whether the suit seeks a (permissible) domes-
+tic or (impermissible) foreign application of the provision.2
+To make that determination, courts must start by identifying
+the “ ` “focus” of congressional concern&#x27; ” underlying the pro-
+vision at issue. Id., at 336. “The focus of a statute is `the
+object of its solicitude,&#x27; which can include the conduct it
+`seeks to “regulate,” &#x27; as well as the parties and interests it
+`seeks to “protect” &#x27; or vindicate.” WesternGeco LLC v. ION
+Page Proof Pending Publication
+Geophysical Corp., 585 U. S. –––, ––– (2018) (alterations
+omitted).
+
+Step two does not end with identifying statutory focus.
+We have repeatedly and explicitly held that courts must
+“identif[y] `the statute&#x27;s “focus” &#x27; and as[k] whether the con-
+duct relevant to that focus occurred in United States terri-
+tory.” Id., at ––– (emphasis added); accord, e. g., RJR Na-
+bisco,
+
+579 U. S., at 337
+
+. Thus, to prove that a claim involves
+a domestic application of a statute, “plaintiffs must establish
+that `the conduct relevant to the statute&#x27;s focus occurred in
+the United States.&#x27; ” Nestlé, 593 U. S., at ––– – ––– (empha-
+sis added); see, e. g., WesternGeco, 585 U. S., at ––– – –––
+(holding that a claim was a domestic application of the Patent
+Act because the infringing acts—the conduct relevant to the
+focus of the provisions at issue—were committed in the
+United States); Morrison, 561 U. S., at 266–267, 271–273
+
+2
+
+As we have noted, courts may take these steps in any order. See,
+e. g., Yegiazaryan v. Smagin,
+
+599 U. S. 533, 542, n. 2
+
+(2023).
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+419
+
+Opinion of the Court
+
+(concluding that a claim was a foreign application of the Se-
+curities and Exchange Act because the “purchase-and-sale
+transactions” at issue occurred outside of the United States).
+
+Step two is designed to apply the presumption against ex-
+traterritoriality to claims that involve both domestic and for-
+eign activity, separating the activity that matters from the
+activity that does not. After all, we have long recognized
+that the presumption would be meaningless if any domestic
+conduct could defeat it. See Morrison,
+
+561 U. S., at 266
+
+.
+Thus, “ `[i]f the conduct relevant to the statute&#x27;s focus oc-
+curred in the United States, then the case involves a permis-
+sible domestic application&#x27; of the statute, `even if other con-
+duct occurred abroad.&#x27; ” WesternGeco, 585 U. S., at –––
+(quoting RJR Nabisco,
+
+579 U. S., at 337
+
+). And “if the rele-
+vant conduct occurred in another country, `then the case in-
+volves an impermissible extraterritorial application regard-
+less of any other conduct that occurred in U. S. territory.&#x27; ”
+WesternGeco, 585 U. S., at ––– (quoting RJR Nabisco, 579
+Page Proof Pending Publication
+U. S., at 337). Of course, if all the conduct “ `regarding [the]
+violations `took place outside the United States,&#x27; ” then
+courts do “not need to determine . . . the statute&#x27;s `focus&#x27; ” at
+all.
+
+Id., at 337
+
+. In that circumstance, there would be no
+domestic conduct that could be relevant to any focus, so the
+focus test has no fltering role to play. See, e. g., Nestlé, 593
+U. S., at ––– ; Kiobel,
+
+569 U. S., at 124
+
+.
+
+B
+
+With this well-established framework in mind, the frst
+question is whether the relevant provisions of the Lanham
+Act, see §§ 1114(1)(a), 1125(a)(1), provide “a clear, affrmative
+indication” that they apply extraterritorially, RJR Nabisco,
+
+579 U. S., at 337
+
+.3 They do not.
+
+3
+
+Our cases sometimes refer to whether the “statute” applies extraterri-
+torially, but the two-step analysis applies at the level of the particular
+provision implicated. See, e. g., RJR Nabisco,
+
+579 U. S., at 346
+
+; Morrison
+v. National Australia Bank Ltd.,
+
+561 U. S. 247
+
+, 264–265 (2010).
+420
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+It is a “rare statute that clearly evidences extraterritorial
+effect despite lacking an express statement of extraterritori-
+ality.”
+
+Id., at 340
+
+. Our decision in RJR Nabisco illustrates
+the clarity required at step one of our framework. There,
+we held that the Racketeer Infuenced and Corrupt Organi-
+zations Act could have extraterritorial application in some
+circumstances because many of its predicate offenses “plainly
+apply to at least some foreign conduct” and “[a]t least one
+predicate . . . applies only to conduct occurring outside the
+United States.”
+
+Id., at 338
+
+.
+
+Here, neither provision at issue provides an express state-
+ment of extraterritorial application or any other clear indica-
+tion that it is one of the “rare” provisions that nonetheless
+applies abroad. Both simply prohibit the use “in com-
+merce,” under congressionally prescribed conditions, of pro-
+tected trademarks when that use “is likely to cause confu-
+sion.” §§ 1114(1)(a), 1125(a)(1).
+Page Proof Pending Publication
+
+Hetronic acknowledges that neither provision on its own
+signals extraterritorial application, but it argues that the
+requisite indication can be found in the Lanham Act&#x27;s def-
+inition of “commerce,” which applies to both provisions.
+Under that definition, “ `commerce&#x27; means all commerce
+which may lawfully be regulated by Congress.” § 1127.
+Hetronic offers two reasons why this defnition is suffcient
+to rebut the presumption against extraterritoriality. First,
+it argues that the language naturally leads to this result be-
+cause Congress can lawfully regulate foreign conduct under
+the Foreign Commerce Clause. Second, it contends that ex-
+traterritoriality is confrmed by the fact that this defnition
+is unique in the U. S. Code and thus differs from what it
+describes as “boilerplate” defnitions of “ `commerce&#x27; ” in
+other statutes. Brief for Respondent 23.
+
+Neither reason is suffcient. When applying the presump-
+tion, “ `we have repeatedly held that even statutes . . . that
+expressly refer to “ foreign commerce” &#x27; ” when defining
+“commerce” are not extraterritorial. Morrison, 561 U. S.,
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+421
+
+Opinion of the Court
+
+at 262–263; see also RJR Nabisco,
+
+579 U. S., at 344
+
+. This
+conclusion dooms Hetronic&#x27;s argument. If an express statu-
+tory reference to “foreign commerce” is not enough to rebut
+the presumption, the same must be true of a defnition of
+“commerce” that refers to Congress&#x27;s authority to regulate
+foreign commerce. That result does not change simply be-
+cause the provision refers to “all” commerce Congress can
+regulate. See Kiobel,
+
+569 U. S., at 118
+
+(“[I]t is well estab-
+lished that generic terms like `any&#x27; or `every&#x27; do not rebut
+the presumption against extraterritoriality”). And the
+mere fact that the Lanham Act contains a substantively simi-
+lar defnition that departs from the so-called “boilerplate”
+defnitions used in other statutes cannot justify a different
+conclusion either.
+
+C
+
+Because § 1114(1)(a) and § 1125(a)(1) are not extraterrito-
+rial, we must consider when claims involve “domestic” appli-
+Page Proof Pending Publication
+cations of these provisions. As discussed above, the proper
+test requires determining the provision&#x27;s focus and then as-
+certaining whether Hetronic can “establish that `the conduct
+relevant to [that] focus occurred in the United States.&#x27; ”
+Nestlé, 593 U. S., at ––– – –––.
+
+Much of the parties&#x27; dispute in this case misses this critical
+point and centers on the “focus” of the relevant provisions
+without regard to the “conduct relevant to that focus.”
+WesternGeco, 585 U. S., at –––. Abitron contends that
+§ 1114(1)(a) and § 1125(a)(1) focus on preventing infringing
+use of trademarks, while Hetronic argues that they focus
+both on protecting the goodwill of mark owners and on pre-
+venting consumer confusion. The United States as amicus
+curiae argues that the provisions focus on only likely con-
+sumer confusion.
+
+The parties all seek support for their positions in Steele v.
+Bulova Watch Co.,
+
+344 U. S. 280
+
+(1952), but that decision is
+of little assistance here. There, we considered a suit alleg-
+ing that the defendant, through activity in both the United
+422
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+States and Mexico, had violated the Lanham Act by produc-
+ing and selling watches stamped with a trademark that was
+protected in the United States. Although we allowed the
+claim to proceed, our analysis understandably did not follow
+the two-step framework that we would develop decades
+later. Our decision was instead narrow and factbound. It
+rested on the judgment that “the facts in the record . . . when
+viewed as a whole” were suffcient to rebut the presumption
+against extraterritoriality.
+
+Id., at 285
+
+. In reaching this
+conclusion, we repeatedly emphasized both that the defend-
+ant committed “essential steps” in the course of his infring-
+ing conduct in the United States and that his conduct was
+likely to and did cause consumer confusion in the United
+States.4
+
+Id.,
+
+at 286–287; accord, e. g.,
+
+id., at 286
+
+(“His opera-
+tions and their effects were not confned within the territo-
+rial limits of a foreign nation”);
+
+id., at 288
+
+(“[P]etitioner by
+his `own deliberate acts, here and elsewhere, brought about
+forbidden results within the United States&#x27; ” (alteration
+Page Proof Pending Publication
+omitted)). Because Steele implicated both domestic con-
+duct and a likelihood of domestic confusion, it does not tell
+us which one determines the domestic applications of
+§ 1114(1)(a) and § 1125(a)(1).
+
+With Steele put aside, then, we think the parties&#x27; particu-
+lar debate over the “focus” of § 1114(1)(a) and § 1125(a)(1) in
+the abstract does not exhaust the relevant inquiry. The ulti-
+mate question regarding permissible domestic application
+turns on the location of the conduct relevant to the focus.
+See, e. g., RJR Nabisco,
+
+579 U. S., at 337
+
+. And the conduct
+relevant to any focus the parties have proffered is infringing
+use in commerce, as the Act defnes it.
+
+This conclusion follows from the text and context of
+§ 1114(1)(a) and § 1125(a)(1). Both provisions prohibit the
+
+4
+
+For example, we noted that the trademark owner&#x27;s “Texas sales repre-
+sentative received numerous complaints from [American] retail jewelers
+. . . whose customers brought in for repair defective” branded watches.
+Steele,
+
+344 U. S., at 285
+
+; accord, Bulova Watch Co. v. Steele,
+
+194 F. 2d 567,
+571
+
+(CA5 1952).
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+423
+
+Opinion of the Court
+
+unauthorized use “in commerce” of a protected trademark
+when, among other things, that use “is likely to cause confu-
+sion.” §§ 1114(1)(a), 1125(a)(1). In other words, Congress
+proscribed the use of a mark in commerce under certain con-
+ditions. This conduct, to be sure, must create a suffcient
+risk of confusion, but confusion is not a separate require-
+ment; rather, it is simply a necessary characteristic of an
+offending use.5 Because Congress has premised liability on
+a specifc action (a particular sort of use in commerce), that
+specifc action would be the conduct relevant to any focus on
+offer today. See, e. g., WesternGeco, 585 U. S., at ––– – –––.
+
+In sum, as this case comes to us, “use in commerce” is the
+conduct relevant to any potential focus of § 1114(1)(a) and
+§ 1125(a)(1) because Congress deemed a violation of either
+provision to occur each time a mark is used in commerce in
+the way Congress described, with no need for any actual
+confusion. Under step two of our extraterritoriality stand-
+ard, then, “use in commerce” provides the dividing line be-
+Page Proof Pending Publication
+tween foreign and domestic applications of these Lanham
+Act provisions.
+
+III
+
+Resisting this straightforward application of our prece-
+dent, Justice Sotomayor concludes that step two of our
+extraterritoriality framework turns solely on whether “the
+
+5
+
+Both provisions “refer to a `likelihood&#x27; of harm, rather than a completed
+harm.” Moseley v. V Secret Catalogue, Inc.,
+
+537 U. S. 418, 432
+
+(2003). In
+other words, “actual confusion is not necessary in order to prove infringe-
+ment.” Restatement (Third) of Unfair Competition § 23, at 250, Com-
+ment b (1993); accord, id., § 23, at 251, Comment d; 4 J. McCarthy, Trade-
+marks and Unfair Competition § 23:12, at 23–157 (5th ed. 2023) (McCarthy)
+(“ `[I]t is black letter law that actual confusion need not be shown to prevail
+under the Lanham Act, since . . . the Act requires only a likelihood of
+confusion&#x27; ”). Instead, the provisions treat confusion as a means to limit
+liability to only certain “bona fde use[s] of a mark in the ordinary course
+of trade.”
+
+15 U. S. C. § 1127
+
+(defning “use in commerce”); see Patent and
+Trademark Offce v. Booking.com B. V., 591 U. S. –––, ––– (2020) (“[A]
+competitor&#x27;s use does not infringe a mark [under § 1114(1)(a) and
+§ 1125(a)(1)] unless it is likely to confuse consumers”).
+424
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+object of the statute&#x27;s focus is found in, or occurs in, the
+United States.” Post, at 436 (opinion concurring in judg-
+ment). Applied to the Lanham Act, the upshot of this focus-
+only standard is that any claim involving a likelihood of con-
+sumer confusion in the United States would be a “domestic”
+application of the Act. This approach is wrong, and it would
+give the Lanham Act an untenably broad reach that under-
+mines our extraterritoriality framework.
+
+A
+
+To justify looking only to a provision&#x27;s “focus,” Justice
+Sotomayor maintains that “an application of a statute” can
+still be domestic “when foreign conduct is implicated.”
+Post, at 438. If this assertion simply means that a permissi-
+ble domestic application can occur even when some foreign
+“activity is involved in the case,” Morrison,
+
+561 U. S., at 266
+
+,
+then it is true but misses the point. When a claim involves
+Page Proof Pending Publication
+both domestic and foreign activity, the question is whether
+“ `the conduct relevant to the statute&#x27;s focus occurred in the
+United States.&#x27; ” Nestlé, 593 U. S., at ––– – –––. If that
+“ `conduct . . . occurred in the United States, then the case
+involves a permissible domestic application&#x27; of the statute
+`even if other conduct occurred abroad.&#x27; ” WesternGeco, 585
+U. S., at –––. But “if the conduct relevant to the focus oc-
+curred in a foreign country, then the case involves an imper-
+missible extraterritorial application regardless of any other
+conduct that occurred in U. S. territory.” RJR Nabisco,
+
+579
+U. S., at 337
+
+; see, e. g., WesternGeco, 585 U. S., at –––; Nestlé,
+593 U. S., at ––– – –––; Morrison, 561 U. S., at 266–267,
+271–273.
+
+These holdings were not, as Justice Sotomayor suggests,
+premised on this Court&#x27;s “frst conclud[ing] (or assum[ing]
+without deciding) that the focus of the provision at issue was
+conduct.” Post, at 440. They were unambiguously part of
+this Court&#x27;s articulation of the two-step framework, and, in
+each case, these holdings came before we began analyzing
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+425
+
+Opinion of the Court
+
+the focus of the provisions at issue. For this reason, none
+of our cases has ever held that statutory focus was disposi-
+tive at step two of our framework. To the contrary, we have
+acknowledged that courts do “not need to determine [a] stat-
+ute&#x27;s `focus&#x27; ” when all conduct regarding the violations
+“ `took place outside the United States.&#x27; ” RJR Nabisco,
+
+579
+U. S., at 337
+
+(quoting Kiobel,
+
+569 U. S., at 124
+
+); see, e. g.,
+Nestlé, 593 U. S., at ––– (“To plead facts suffcient to support
+a domestic application of the [Alien Tort Statute], plaintiffs
+must allege more domestic conduct than general corporate
+activity”). That conclusion, as well as the decisions applying
+it, are inexplicable under a focus-only standard. See supra,
+at 419.
+
+Beyond straying from established precedent, a focus-only
+approach would create headaches for lower courts required
+to grapple with this new approach. For statutes (like this
+one) regulating conduct, the location of the conduct relevant
+to the focus provides a clear signal at both steps of our two-
+Page Proof Pending Publication
+step framework. See RJR Nabisco,
+
+579 U. S., at 335, 337
+
+.
+Under Justice Sotomayor&#x27;s standard, by contrast, litigants
+and lower courts are told that the step-two inquiry turns on
+the “ `focus&#x27; ” alone, which (as we have said) “can be `conduct,&#x27;
+`parties,&#x27; or `interests&#x27; that Congress sought to protect or
+regulate.” Post, at 439; see WesternGeco, 585 U. S., at –––.
+As a result, almost any claim involving exclusively foreign
+conduct could be repackaged as a “domestic application.”
+And almost any claim under a non-extraterritorial provision
+could be defeated by labeling it a “foreign application,” even
+if the conduct at issue was exclusively domestic. This is far
+from the measure of certainty that the presumption against
+extraterritoriality is designed to provide.
+
+B
+
+Justice Sotomayor’s expansive understanding of the
+Lanham Act&#x27;s domestic applications threatens to negate the
+presumption against extraterritoriality. In Morrison, we
+426
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+warned that “the presumption against extraterritorial appli-
+cation would be a craven watchdog indeed if it retreated to
+its kennel whenever some domestic activity is involved in the
+case.”
+
+561 U. S., at 266
+
+. If a claim under the Act involves
+a domestic application whenever particular “ `effects are
+likely to occur in the United States,&#x27; ” post, at 437, the watch-
+dog is nothing more than a muzzled Chihuahua. Under such
+a test, it would not even be necessary that “some” domestic
+activity be involved. It would be enough for there to be
+merely a likelihood of an effect in this country. Applying
+that standard here would require even less connection to the
+United States than some explicitly extraterritorial statutes,
+which must have, at a minimum, actual domestic effects to
+be invoked. See, e. g., Hartford Fire Ins. Co. v. California,
+
+509 U. S. 764, 796
+
+(1993) (holding that the extraterritorial
+provision at issue “applies to foreign conduct that was meant
+to produce and did in fact produce some substantial effect in
+Page Proof Pending Publication
+the United States”).
+
+This approach threatens “ `international discord.&#x27; ” Kio-
+bel,
+
+569 U. S., at 115
+
+. In nearly all countries, including the
+United States, trademark law is territorial—i. e., “a trade-
+mark is recognized as having a separate existence in each
+sovereign territory in which it is registered or legally recog-
+nized as a mark.” 5 McCarthy § 29:1, at 29–4 to 29–5.
+Thus, each country is empowered to grant trademark rights
+and police infringement within its borders. See, e. g., ibid.;
+Ingenohl v. Olsen & Co.,
+
+273 U. S. 541, 544
+
+(1927); A. Bour-
+jois & Co. v. Katzel,
+
+260 U. S. 689, 692
+
+(1923).
+
+This principle has long been enshrined in international law.
+Under the Paris Convention for the Protection of Industrial
+Property, July 14, 1967, 21 U. S. T. 1583, T. I. A. S. No. 6923,
+a “mark duly registered in a country of the Union shall be
+regarded as independent of marks registered in other coun-
+tries of the Union,” and the seizure of infringing goods is
+authorized “on importation” to a country “where such mark
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+427
+
+Opinion of the Court
+
+or trade name is entitled to legal protection.” Arts. 6(3),
+9(1), id., at 1639, 1647. The Convention likewise provides
+mechanisms for trademark holders to secure trademark pro-
+tection in other countries under the domestic law of those
+countries. Arts. 2(1), 4(1)–(2), id., at 1631–1632; see also 5
+McCarthy § 29:1, at 29–6 to 29–7; Protocol Relating to Ma-
+drid Agreement Concerning International Registration of
+Marks, June 27, 1989, T. I. A. S. No. 03–112, S. Treaty Doc.
+No. 106–41 (entered into force Dec. 1, 1995) (providing mech-
+anisms for the extension of trademark protection to multiple
+jurisdictions under domestic law). The Lanham Act, which
+is designed to implement “treaties and conventions respect-
+ing trademarks,” § 1127, incorporates this territorial prem-
+ise, mandating that registration of a foreign trademark in
+the United States “shall be independent of the registra-
+tion in the country of origin” and that the rights of that
+mark in the United States are governed by domestic law,
+Page Proof Pending Publication
+§ 1126(f).
+
+Because of the territorial nature of trademarks, the “prob-
+ability of incompatibility with the applicable laws of other
+counties is so obvious that if Congress intended such foreign
+application `it would have addressed the subject of conficts
+with foreign laws and procedures.&#x27; ” Morrison,
+
+561 U. S., at
+269
+
+. The use of a mark—even confned to one country—will
+often have effects that radiate to any number of countries.
+And when determining exactly what form of abstract con-
+sumer confusion is suffcient in a given case, the Judiciary
+would be thrust into the unappetizing task of “navigating
+foreign policy disputes belong[ing] to the political branches.”
+Jesner v. Arab Bank, PLC, 584 U. S. –––, ––– (2018) (Gor-
+such, J., concurring in part and concurring in judgment). If
+enough countries took this approach, the trademark system
+would collapse.
+
+This tension has not been lost on other sovereign nations.
+The European Commission gravely warns this Court against
+428
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Opinion of the Court
+
+applying the Lanham Act “to acts of infringement occurring
+. . . in the European Union” and outside of the United States.
+Brief for European Commission on Behalf of the European
+Union as Amicus Curiae 4 (emphasis added). To “police al-
+legations of infringement occurring in Germany,” it contin-
+ues, would be an “unseemly” act of “meddling in extraterri-
+torial affairs,” given “international treaty obligations that
+equally bind the United States.” Id., at 28. As the Com-
+mission and other foreign amici recognize, the “system only
+works if all participating states respect their obligations, in-
+cluding the limits on their power.” Id., at 29; see also, e. g.,
+Brief for German Law Professors as Amici Curiae 12; Brief
+for Guido Westkamp as Amicus Curiae 2–3. It thus bears
+repeating our longstanding admonition that “United States
+law governs domestically but does not rule the world.” Mi-
+crosoft Corp.,
+
+550 U. S., at 454
+
+.
+
+IV
+Page Proof Pending Publication
+
+In sum, we hold that § 1114(1)(a) and § 1125(a)(1) are not
+extraterritorial and that the infringing “use in commerce” of
+a trademark provides the dividing line between foreign and
+domestic applications of these provisions. Under the Act,
+the “term `use in commerce&#x27; means the bona fde use of a
+mark in the ordinary course of trade,” where the mark
+serves to “identify and distinguish [the mark user&#x27;s] goods
+. . . and to indicate the source of the goods.” § 1127.6 Be-
+cause the proceedings below were not in accord with this
+understanding of extraterritoriality, we vacate the judgment
+of the Court of Appeals and remand the case for further pro-
+ceedings consistent with this opinion.
+
+It is so ordered.
+
+6
+
+Justice Jackson has proposed a further elaboration of “use in com-
+merce,” see post, at 429–432 (concurring opinion), but we have no occasion
+to address the precise contours of that phrase here.
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+429
+
+Jackson, J., concurring
+
+Justice Jackson, concurring.
+
+I agree with the Court that
+
+15 U. S. C. § 1114  (1)(a) and
+§ 1125(a)(1) do not apply extraterritorially. Ante, at 421. I
+also agree that the “ `use in commerce&#x27; of a trademark” that
+both statutory sections describe “provides the dividing line
+between foreign and domestic applications” of these provi-
+sions. Ante, at 428. The Court has no need to elaborate
+today upon what it means to “use [a trademark] in com-
+merce,” § 1127, nor need it discuss how that meaning guides
+the permissible-domestic-application question in a particular
+case. I write separately to address those points.
+
+It is clear beyond cavil that what makes a trademark a
+trademark under the Lanham Act is its source-identifying
+function. See Jack Daniel&#x27;s Properties, Inc. v. VIP Prod-
+ucts LLC,
+
+599 U. S. 140
+
+, 146 (2023); Qualitex Co. v. Jacobson
+Products Co.,
+
+514 U. S. 159
+
+, 162–163 (1995). That is, under
+the Act, a trademark is “any word, name, symbol, or device,
+Page Proof Pending Publication
+or any combination thereof,” that “a person” “use[s]” or “in-
+ten[ds] to use” “to identify and distinguish his or her goods
+. . . from those manufactured or sold by others and to indicate
+the source of the goods.” § 1127; see also Qualitex Co., 514
+U. S., at 162–163 (emphasizing centrality of this source-
+identifying function). Sections 1114(1)(a) and 1125(a)(1) per-
+mit a mark owner to sue someone who is “us[ing that] mark
+in commerce” in a way “ `likely to cause confusion, or to cause
+mistake, or to deceive.&#x27; ” B&B Hardware, Inc. v. Hargis In-
+dustries, Inc.,
+
+575 U. S. 138
+
+, 144 (2015).
+
+Critically, the Act defnes “ `use in commerce&#x27; ” as “the
+bona fde use of a mark in the ordinary course of trade.”
+§ 1127. And, in light of the core source-identifying function
+of marks, Congress&#x27;s statutory scheme embodies a distinc-
+tion between trademark uses (use of a symbol or equivalent
+“ `to identify or brand [a defendant&#x27;s] goods or services&#x27; ”) and
+“ `non-trademark uses&#x27; ” (use of a symbol—even the same
+one—“in a `non-source-identifying way&#x27; ”). Jack Daniel&#x27;s,
+430
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Jackson, J., concurring
+
+599 U. S., at 155–156. This all points to something key
+about what it means to use a trademark in the sense Con-
+gress prohibited—i. e., in a way likely to commit the “cardi-
+nal sin” of “confus[ing] consumers about source.” Id., at 157.
+
+Simply put, a “use in commerce” does not cease at the
+place the mark is frst affxed, or where the item to which it
+is affxed is frst sold. Rather, it can occur wherever the
+mark serves its source-identifying function. So, even after
+a trademark begins to be “use[d] in commerce” (say, when
+goods on which it is placed are sold), that trademark is also
+“use[d] in commerce” wherever and whenever those goods
+are in commerce, because as long as they are, the trademark
+“identif[ies] and distinguish[es] . . . the source of the goods.”
+§ 1127. Such a use is not free-foating; the trademark is
+being used by the “person” who put that trademark on the
+goods “to identify and distinguish” them in commerce and
+“indicate the[ir] source.” Ibid. This is the “use in com-
+Page Proof Pending Publication
+merce” to which § 1114(1)(a) and § 1125(a)(1) refer.
+
+Because it is “use in commerce”—as Congress has defned
+it—that “provides the dividing line between foreign and
+domestic applications of ” these provisions, ante, at 428,
+the permissible-domestic-application inquiry ought to be
+straightforward. If a marked good is in domestic commerce,
+and the mark is serving a source-identifying function in the
+way Congress described, § 1114(1)(a) and § 1125(a)(1) may
+reach the “person,” § 1127, who is “us[ing that m]ark as a
+trademark,” Jack Daniel&#x27;s,
+
+599 U. S., at 157
+
+. But if the
+mark is not serving that function in domestic commerce, then
+the conduct Congress cared about is not occurring domesti-
+cally, and these provisions&#x27; purely domestic sweep cannot
+touch that person.
+
+Consider an example. Imagine that a German company
+begins making and selling handbags in Germany marked
+“Coache” (the owner&#x27;s family name). Next, imagine that
+American students buy the bags while on spring break over-
+seas, and upon their return home employ those bags to carry
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+431
+
+Jackson, J., concurring
+
+personal items. Imagine fnally that a representative of
+Coach (the United States company) sees the students with
+the bags and persuades Coach to sue the German company
+for Lanham Act infringement, fearing that the “Coache”
+mark will cause consumer confusion. Absent additional
+facts, such a claim seeks an impermissibly extrater-
+ritorial application of the Act. The mark affxed to the
+students&#x27; bags is not being “use[d] in commerce” domesti-
+cally as the Act understands that phrase: to serve a source-
+identifying function “in the ordinary course of trade, ”
+§ 1127.
+
+Now change the facts in just one respect: The American
+students tire of the bags six weeks after returning home,
+and resell them in this country, confusing consumers and
+damaging Coach&#x27;s brand. Now, the marked bags are in do-
+mestic commerce; the marks that the German company af-
+fxed to them overseas continue “to identify and distinguish”
+the goods from others in the (now domestic) marketplace and
+Page Proof Pending Publication
+to “indicate the source of the goods.” Ibid. So the German
+company continues to “use [the mark] in commerce” within
+the meaning of the Act, thus triggering potential liabil-
+ity under § 1114(1)(a) and § 1125(a)(1). This result makes
+eminent sense given the source-identifying function of a
+trademark.1
+
+In brief, once the marks on its bags are serving their core
+source-identifying function in commerce in the United
+States, this German company is doing—domestically—ex-
+actly what Congress sought to proscribe. Accordingly, the
+German company may be subject to liability for this domestic
+
+1
+
+Trademarks facilitate the accumulation of business goodwill whenever
+and wherever marked goods are in commerce. The manufacturer of
+source-marked goods reaps a goodwill beneft to the extent that consumers
+like its product, see Two Pesos, Inc. v. Taco Cabana, Inc.,
+
+505 U. S. 763, 774
+
+(1992), and that beneft runs to the manufacturer whenever a trademark is
+serving a source-identifying function with respect to items in commerce—
+however that commercial status came to be.
+432
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+conduct—i. e., it cannot successfully obtain dismissal of the
+lawsuit on extraterritoriality grounds—even though it never
+sold the bags in, or directly into, the United States.2
+
+Guided by this understanding of “use in commerce,” I join
+the Court&#x27;s opinion in full.
+
+Justice Sotomayor, with whom The Chief Justice,
+Justice Kagan, and Justice Barrett join, concurring in
+the judgment.
+
+Sections 32(1)(a) and 43(a)(1)(A) of the Lanham Act pro-
+hibit trademark infringement and unfair competition activi-
+ties that are “likely to cause confusion, or to cause mistake,
+or to deceive.”
+
+60 Stat. 437  , 441, as amended,
+
+15 U. S. C.
+§§ 1114  (1)(a), 1125(a)(1)(A). 1 The issue in this case is
+whether, and to what extent, these provisions apply to activi-
+ties that occur in a foreign country. I agree with the majori-
+ty&#x27;s conclusion that the decision below must be vacated. I
+disagree, however, with the extraterritoriality framework
+Page Proof Pending Publication
+that the Court adopts today. In my view, §§ 32(1)(a) and
+
+2
+
+I will not attempt to discuss every way in which a marked item might
+be “in commerce” such that the trademark is being used “in the ordinary
+course of trade” domestically. § 1127. But, in the internet age, one could
+imagine a mark serving its critical source-identifying function in domestic
+commerce even absent the domestic physical presence of the items whose
+source it identifes. See, e. g., 5 J. McCarthy, Trademarks and Unfair
+Competition § 29:56 (5th ed. Supp. 2023) (“The use of an infringing mark
+as part of an Internet site available for use in the United States may
+constitute an infringement of the mark in the United States”); 4 id.,
+§ 25:54.50 (“When an alleged infringing mark is used on the internet, the
+use is clearly a `use in commerce&#x27; ”); 1 id., § 3:7 (discussing “evidence of use
+as a trademark” where “a designation is prominently displayed in a way
+easily recognized by web users as an indicator of origin”; accord, In re
+Sones,
+
+590 F. 3d 1282, 1288
+
+(CA Fed. 2009) (observing, with respect to the
+use-in-commerce requirement, that a “ `website [can be] an electronic retail
+store, and the web page [can be] a shelf-talker or banner which encourages
+the consumer to buy the product&#x27; ”).
+
+1
+
+For simplicity, this opinion refers to this likelihood of “confusion,” “mis-
+take,” or “decei[t]” as likelihood of consumer confusion.
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+433
+
+Sotomayor, J., concurring in judgment
+
+43(a)(1)(A) of the Lanham Act extends to activities carried
+out abroad when there is a likelihood of consumer confusion
+in the United States.
+
+I
+
+This Court previously considered the extraterritoriality of
+the Lanham Act in Steele v. Bulova Watch Co.,
+
+344 U. S. 280
+
+(1952). There, the Court applied the Lanham Act to trade-
+mark infringement and unfair competition activities that oc-
+curred abroad but confused consumers in the United States.
+See
+
+id., at 281
+
+, 286–287. Because the Court decided Steele
+70 years ago, it had no occasion to apply the two-step frame-
+work that the Court has since developed for evaluating the
+extraterritorial reach of a statute. A proper application of
+that framework, however, leads to a result consistent with
+Steele: Although there is no clear indication that the Lanham
+Act provisions at issue rebut the presumption against ex-
+traterritoriality at step one, a domestic application of the
+Page Proof Pending Publication
+statute can implicate foreign conduct at step two, so long
+as the plaintiff proves a likelihood of consumer confusion
+domestically.
+
+A
+
+In Steele, the Bulova Watch Company, Inc., a New York
+corporation that marketed watches under the registered
+U. S. mark “Bulova,” sued Sidney Steele, a U. S. citizen and
+resident of Texas with a watch business in Mexico City.
+
+Id.,
+at 281, 284
+
+. Upon discovering that the mark “Bulova” was
+not registered in Mexico, Steele obtained the Mexican regis-
+tration of the mark, assembled watches in Mexico using com-
+ponent parts he had procured from the United States and
+Switzerland, and “stamped his watches with `Bulova&#x27; and
+sold them as such.”
+
+Id., at 281
+
+, 284–285. As a result, “spu-
+rious `Bulovas&#x27; fltered through the Mexican border into this
+country,” causing a Bulova Watch Company&#x27;s sales repre-
+sentative in the United States to “receiv[e] numerous com-
+plaints from retail jewelers in the Mexican border area [of
+434
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+Texas] whose customers brought in for repair defective `Bul-
+ovas&#x27; which upon inspection often turned out not to be prod-
+ucts of that company.”
+
+Id.,
+
+at 285–286. Steele “committed
+no illegal acts within the United States.”
+
+Id., at 282
+
+.
+
+The Court held that, because Steele&#x27;s “operations and their
+effects were not confned within the territorial limits of a
+foreign nation,” the Lanham Act applied to Steele&#x27;s activi-
+ties.
+
+Id., at 286
+
+. The Court emphasized that Steele&#x27;s con-
+duct had the potential to “refect adversely on Bulova Watch
+Company&#x27;s trade reputation” in the United States.
+
+Ibid.
+
+By contrast, the fact that Steele “affxed the mark `Bulova&#x27;
+in Mexico City rather than here” was not “material.”
+
+Id.,
+at 287
+
+.
+
+B
+
+Following Steele, the Courts of Appeals developed various
+tests, modeled after Steele&#x27;s facts, to address the Lanham
+Act&#x27;s extraterritorial reach.2 This Court also subsequently
+Page Proof Pending Publication
+adopted a two-step framework for determining when a stat-
+ute can apply extraterritorially to foreign conduct. That
+framework implements “a canon of statutory construction
+known as the presumption against extraterritoriality.”
+RJR Nabisco, Inc. v. European Community,
+
+579 U. S. 325,
+335
+
+(2016). The presumption refects the “longstanding
+principle of American law that legislation of Congress, unless
+a contrary intent appears, is meant to apply only within the
+territorial jurisdiction of the United States.” Morrison v.
+National Australia Bank Ltd.,
+
+561 U. S. 247, 255
+
+(2010) (in-
+ternal quotation marks omitted). That is, courts presume
+
+2
+
+See, e. g., Trader Joe&#x27;s Co. v. Hallatt,
+
+835 F. 3d 960, 969
+
+(CA9 2016);
+McBee v. Delica Co.,
+
+417 F. 3d 107, 111
+
+(CA1 2005); International Cafe,
+S. A. L. v. Hard Rock Cafe Int&#x27;l (U. S. A.), Inc.,
+
+252 F. 3d 1274, 1278
+
+(CA11
+2001); Aerogroup Int&#x27;l, Inc. v. Marlboro Footworks, Ltd.,
+
+152 F. 3d 948
+
+(CA Fed. 1998); Nintendo of Am., Inc. v. Aeropower Co.,
+
+34 F. 3d 246
+
+, 250
+(CA4 1994); American Rice, Inc. v. Arkansas Rice Growers Cooperative
+Assn.,
+
+701 F. 2d 408, 414, n. 8
+
+(CA5 1983); Vanity Fair Mills, Inc. v.
+T. Eaton Co.,
+
+234 F. 2d 633
+
+, 642–643 (CA2 1956).
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+435
+
+Sotomayor, J., concurring in judgment
+
+that, “in general, `United States law governs domestically
+but does not rule the world.&#x27; ” RJR Nabisco,
+
+579 U. S., at
+335
+
+(quoting Microsoft Corp. v. AT&T Corp.,
+
+550 U. S. 437,
+454
+
+(2007)).
+
+Under this framework, the Court frst asks “whether the
+presumption against extraterritoriality has been rebutted”
+by “a clear, affrmative indication that [the statute] applies
+extraterritorially.” RJR Nabisco,
+
+579 U. S., at 337
+
+. If the
+presumption is not rebutted at that frst step, the Court then
+proceeds to determine at step two “whether the case in-
+volves a domestic application of the statute.”
+
+Ibid.
+
+To de-
+termine whether a domestic application exists, the Court
+must ascertain the statute&#x27;s “focus,” i.e., “the objec[t] of the
+statute&#x27;s solicitude.” Morrison, 561 U. S., at 266–267.
+
+As I explain below, although I agree with the result the
+Court reaches with respect to the frst step, I disagree with
+its analysis at step two.
+
+1
+Page
+
+Proof Pending Publication
+ Sections 32(1)(a) and 43(a)(1)(A) of the Lanham Act impose
+civil liability on a defendant who “use[s] in commerce” a
+trademark in a manner that is “likely to cause confusion, or
+to cause mistake, or to deceive.”
+
+15 U. S. C. §§ 1114  (1)(a),
+1125(a)(1)(A). The Act in turn defnes “commerce” as “all
+commerce which may lawfully be regulated by Congress.”
+§ 1127.
+
+Under this Court&#x27;s precedents, this language is insuffcient
+to rebut the presumption against extraterritoriality at step
+one. The Court has “repeatedly held that even statutes that
+contain broad language in their defnitions of `commerce&#x27; that
+expressly refer to `foreign commerce&#x27; do not apply abroad”
+to all foreign conduct. Morrison, 561 U. S., at 262–263 (in-
+ternal quotation marks omitted); see also RJR Nabisco,
+
+579
+U. S., at 344
+
+(a statute&#x27;s reference to “foreign commerce”
+does not “mean literally all commerce occurring abroad”).
+The Court has also explained “that generic terms like `any&#x27;
+or `every&#x27; do not rebut the presumption.” Kiobel v. Royal
+436
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+Dutch Petroleum Co.,
+
+569 U. S. 108, 118
+
+(2013). The term
+“all” is not meaningfully different. While “the word con-
+veys breadth,” Peter v. NantKwest, Inc., 589 U. S. –––, –––
+(2019), it does not rebut the presumption either.
+
+2
+
+The Court&#x27;s inquiry at step two centers on the “focus” of
+the statutory provisions. Like the Court&#x27;s analysis at step
+one, this inquiry is contextual; the Court “do[es] not analyze
+the provision at issue in a vacuum.” WesternGeco LLC v.
+ION Geophysical Corp., 585 U. S. –––, ––– (2018). Rather,
+the Court looks at the provision “in concert” with other rele-
+vant provisions and considers “how the statute has actually
+been applied.”
+
+Ibid.
+
+The aim of determining the statutory
+focus is to assess what constitutes a domestic application of
+the statute. An application is domestic when the object of
+the statute&#x27;s focus is found in, or occurs in, the United States.
+Page Proof Pending Publication
+See, e. g., Morrison, 561 U. S., at 266–267, 273 (where the
+“focus of the Exchange Act” is “purchases and sales of se-
+curities,” there is no domestic application of the statute
+when those purchases and securities “occurred outside the
+United States,” regardless of “the place where the decep-
+tion originated”).
+
+The parties offer different interpretations of the focus of
+§§ 32(1)(a) and 43(a)(1)(A). Petitioners argue that the focus
+of the statute is the “use” of the mark “in commerce.” Brief
+for Petitioners 39. Under petitioners&#x27; theory, the Lanham
+Act does not reach any infringing products sold abroad; in-
+stead, the defendant must sell the products directly into the
+United States. Id., at 44–45. Respondent, by contrast, ar-
+gues that the Act has two distinct focuses: protecting mark
+owners from reputational harm and protecting consumers
+from confusion. Brief for Respondent 45–48. Under re-
+spondent&#x27;s view, reputational harm to the mark owner “is
+not necessarily tied to the locus of [consumer] confusion or
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+437
+
+Sotomayor, J., concurring in judgment
+
+the locus of the [defendant&#x27;s] conduct.” Id., at 47. Instead,
+respondent asserts, harm to a mark owner&#x27;s reputation “is
+felt where [the mark owner] resides.” Ibid. The Govern-
+ment, as amicus curiae supporting neither party, offers a
+middle ground. In its view, the focus of the statute is con-
+sumer confusion. See Brief for United States as Amicus
+Curiae 14 (United States Brief). Accordingly, “[w]here
+such effects are likely to occur in the United States, applica-
+tion of Sections 32(1)(a) and 43(a)(1)(A) is a permissible do-
+mestic application of the Act, even if the defendant&#x27;s own
+conduct occurred elsewhere.” Ibid.
+
+I agree with the Government&#x27;s position. Sections 32(1)(a)
+and 43(a)(1)(A) of the Act prohibit specifc types of “use[s]
+in commerce”: uses that are “likely to cause confusion, or
+to cause mistake, or to deceive.”
+
+15 U. S. C. §§ 1114  (1)(a),
+1125(a)(1)(A). The statute thus makes clear that prohibiting
+the use in commerce is “merely the means by which the stat-
+Page Proof Pending Publication
+ute achieves its end” of protecting consumers from confusion.
+WesternGeco LLC, 585 U. S., at –––. Stated differently, “a
+competitor&#x27;s use does not infringe a mark unless it is likely
+to confuse consumers.” Patent and Trademark Offce v.
+Booking.com B.V., 591 U. S. –––, ––– (2020); see 4 J. McCar-
+thy, Trademarks and Unfair Competition § 23:1, p. 23–9 (5th
+ed. 2023) (McCarthy) (“[L]ikelihood of confusion is the key-
+stone of trademark infringement”). Because the statute&#x27;s
+focus is protection against consumer confusion, the statute
+covers foreign infringement activities if there is a likelihood
+of consumer confusion in the United States and all other con-
+ditions for liability are established. See infra, at 443.
+
+Treating consumer confusion as the focus of the Act is con-
+sistent with Steele, which focused on the domestic “effects”
+of the defendant&#x27;s foreign conduct.
+
+344 U. S., at 286
+
+. Steele
+emphasized that, although the defendant did not affx the
+mark or sell the products in the United States, “spurious
+`Bulovas&#x27; fltered through the Mexican border into this coun-
+438
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+try,” causing consumer confusion here.
+
+Id.,
+
+at 285–287.
+These domestic effects, the Court reasoned, could “refect
+adversely on Bulova Watch Company&#x27;s trade reputation” in
+the United States.
+
+Id., at 286
+
+. In other words, consistent
+with the statutory text, Steele focused on the impact of the
+defendant&#x27;s foreign conduct on the consumer market in the
+United States (in accord with the Government&#x27;s view here),
+not the location of the original sale of the infringing product
+or the location of the trademark owner&#x27;s business (contrary
+to petitioners&#x27; and respondent&#x27;s views here).
+
+The Court&#x27;s precedent also supports the view that an ap-
+plication of a statute can be considered domestic even when
+foreign conduct is implicated. In Morrison, for example,
+the Court concluded that § 10(b) of the Securities Exchange
+Act of 1934,
+
+48 Stat. 891  , “does not punish deceptive conduct,
+but only deceptive conduct `in connection with the purchase
+or sale of &#x27; ” securities in the United States.
+
+561 U. S., at 266
+
+(quoting 15 U. S. C. § 78j(b)). Thus, “the focus of the Ex-
+Page Proof Pending Publication
+change Act is not upon the place where the deception origi-
+nated, but upon purchases and sales of securities in the
+United States.”
+
+561 U. S., at 266
+
+. “Those purchase-and-
+sale transactions are the objects of the statute&#x27;s solicitude.”
+
+Id., at 267
+
+. Under Morrison, a domestic application of
+§ 10(b) covers misrepresentations made abroad, so long as
+the deceptive conduct bears the requisite connection to the
+statute&#x27;s focus: the domestic purchase or sale of a security.
+Similarly, under §§ 32(1)(a) and 43(a)(1)(A) of the Lanham
+Act, uses of a mark in commerce are actionable when they
+cause a likelihood of consumer confusion in the United
+States, even when the conduct originates abroad.
+
+II
+
+The Court agrees with petitioners&#x27; bottom line that the Lan-
+ham Act requires a domestic “use in commerce.” See ante, at
+421–423. According to the majority, the “ `use in commerce&#x27;
+provides the dividing line between foreign and domestic ap-
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+439
+
+Sotomayor, J., concurring in judgment
+
+plications of these Lanham Act provisions.” Ante, at 423.
+Yet the majority does not actually take a stance on the focus
+of the Act or apply this Court&#x27;s settled law. Instead, to
+reach its conclusion, the majority transforms the Court&#x27;s ex-
+traterritoriality framework into a myopic conduct-only test.
+
+Specifcally, instead of discerning the statute&#x27;s focus and
+assessing whether that focus is found domestically, as the
+Court&#x27;s precedents command, the majority now requires a
+third step: an assessment of whether the “conduct relevant
+to the focus” occurred domestically, even when the focus of
+the statute is not conduct. Ante, at 422. Making matters
+even more confusing, the majority skips over the middle step
+of this new framework, concluding that it is unnecessary to
+discern the focus of the Lanham Act because “the conduct
+relevant to any potential focus” that “the parties have prof-
+fered” must be “use in commerce,” since that is conduct men-
+tioned in the statute.
+
+Id.,
+
+at 422–423.3 In other words,
+under the Court&#x27;s unprecedented three-step framework, no
+Page Proof Pending Publication
+statute can reach relevant conduct abroad, no matter the
+true object of the statute&#x27;s solicitude.
+
+The Court&#x27;s novel approach transforms the traditional in-
+quiry at step two into a conduct-only test, in direct confict
+with this Court&#x27;s jurisprudence. The Court has expressly
+recognized that a statute&#x27;s “focus” can be “conduct,” “par-
+ties,” or “interests” that Congress sought to protect or regu-
+late. WesternGeco LLC, 585 U. S., at ––– (internal quotation
+marks omitted); see also Morrison,
+
+561 U. S., at 266
+
+(“the
+focus of the Exchange Act is not upon the place where the
+deception originated”). After all, not every federal statute
+subject to an extraterritoriality analysis “directly regulate[s]
+conduct.” Kiobel,
+
+569 U. S., at 116
+
+.
+
+3
+
+Even more confusing still, “use in commerce” is all that matters under
+the majority&#x27;s conduct-only analysis even though other conduct is also
+listed as actionable in at least one of the provisions at issue.
+
+15 U. S. C.
+§ 1114  (1)(a) (“the sale, offering for sale, distribution, or advertising of any
+goods or services”).
+440
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+Because precedent does not support the Court&#x27;s recitation
+of the extraterritoriality framework, the majority retreats
+to a distorted reading of the Court&#x27;s past decisions. The
+majority relies on RJR Nabisco, see ante, at 422, but that
+case does not support the majority&#x27;s course. The Court in
+RJR Nabisco noted that the Racketeer Infuenced and Cor-
+rupt Organizations Act&#x27;s civil suit provision requires an “in-
+jury to business or property.”
+
+579 U. S., at 354
+
+. The Court
+then concluded that there is a domestic application of that
+provision so long as there is a “domestic injury.”
+
+Ibid.
+
+In
+other words, the Court held that the focus of the statute had
+to occur domestically. It did not require a third step.
+
+The Court also repeatedly quotes from cases where the
+Court has said that a domestic application requires that “the
+conduct relevant to the statute&#x27;s focus occurred in the United
+States.” Ante, 418–419, 424. In those cases, however, the
+Court frst concluded (or assumed without deciding) that the
+Page Proof Pending Publication
+focus of the provision at issue was conduct, and only then
+proceeded to consider whether the relevant conduct occurred
+domestically. In WesternGeco, for example, the Court con-
+sidered the extraterritorial application of § 271(f)(2) of the
+Patent Act, which formed “the basis for [the plaintiff&#x27;s] in-
+fringement claim.” 585 U. S., at –––. The “focus” of that
+provision, the Court concluded, is the “act of `suppl[ying] in
+or from the United States,&#x27; ” so the conduct “relevant to that
+focus” was the defendant&#x27;s “domestic act of supplying the
+components that infringed [the plaintiff&#x27;s] patents.” Id.,
+at ––– – –––; see also Nestlé USA, Inc. v. Doe, 593 U. S.
+–––, ––– – ––– (2021) (assuming without deciding that “the
+`focus&#x27; of the [statute] is conduct that violates international
+law” and then concluding that conduct relevant to that focus
+“occurred in Ivory Coast”). In other words, the Court
+looked to whether the focus of the statute at issue occurred
+domestically.
+
+In sum, none of the cases upon which the majority relies
+establish categorically that there must be domestic conduct
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+441
+
+Sotomayor, J., concurring in judgment
+
+in order for there to be a domestic application of a stat-
+ute. Calling this requirement “straightforward,” “estab-
+lished precedent” does not make it so. Ante, at 423, 425.4
+
+The Court&#x27;s transformative approach thwarts Congress&#x27;
+ability to regulate important “interests” or “parties” that
+Congress has the power to regulate. WesternGeco LLC, 585
+U. S., at –––. Some statutes may have a statutory focus that
+is not strictly conduct and that implicates some conduct
+abroad. Cf., e. g., F. Hoffmann-La Roche Ltd v. Empa-
+gran S. A.,
+
+542 U. S. 155, 165
+
+(2004) (recognizing the long-
+established view that U. S. antitrust laws “refect a legisla-
+tive effort to redress domestic antitrust injury that foreign
+anticompetitive conduct has caused” (emphasis deleted)).
+Under the Court&#x27;s new categorical rule, those statutes may
+not cover relevant conduct occurring abroad, even if that
+conduct impacts domestic interests that Congress sought to
+protect. At bottom, by reframing the inquiry at step two as
+Page Proof Pending Publication
+a conduct-only test, the Court&#x27;s new rule frustrates a key
+function of the presumption against extraterritoriality: to
+discern congressional meaning and “preserv[e] a stable back-
+ground against which Congress can legislate with predictable
+effects” to protect domestic interests, Morrison,
+
+561 U. S., at
+261
+
+, including those of U. S. trademark owners and consumers.
+
+4
+
+Relying on RJR Nabisco, Inc. v. European Community,
+
+579 U. S. 325
+
+(2016), the majority argues that the Court has already “acknowledged that
+courts do not need to determine [a] statute&#x27;s `focus&#x27; when all conduct re-
+garding the violations took place outside the United States.” Ante, at
+425 (some internal quotation marks omitted). The portion of RJR Nabi-
+sco that the majority relies upon merely described the Court&#x27;s holding in
+Kiobel v. Royal Dutch Petroleum Co.,
+
+569 U. S. 108
+
+(2013), a case that did
+not involve step two. In Kiobel, the Court held that the statute did not
+rebut the presumption against extraterritoriality at step one and declined
+to address step two of the analysis (including determining the statute&#x27;s
+focus) because the claims at issue did not “touch and concern the territory
+of the United States” other than through “mere corporate presence.”
+
+Id.,
+
+at 124–125. Kiobel does not offer any guidance on what constitutes a
+domestic application of a statute at step two.
+442
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+The Court&#x27;s analysis is also inconsistent with Steele. Ac-
+cording to the Court, “Steele implicated both domestic con-
+duct and a likelihood of domestic confusion,” so it offers no
+guidance in resolving this case. Ante, at 422. No court of
+appeals has read Steele that way, and for good reason: Steele
+clearly recognized that infringing acts consummated abroad
+fall under the purview of the Lanham Act when they gener-
+ate consumer confusion in the United States. See supra, at
+433–434, 437–438.5 Finding Steele “of little assistance” to its
+blinkered approach, the majority reduces Steele to a “narrow”
+case with no application beyond its facts. Ante, at 421–422.
+Steele is no such thing. It addressed the weighty question
+whether the Lanham Act “extend[s] beyond the boundaries
+of the United States,”
+
+344 U. S., at 285
+
+, and has guided the
+lower courts&#x27; extraterritoriality analysis for more than 70
+years. The Court should not “put aside” the Court&#x27;s prece-
+dent merely because it is convenient to do so. Ante, at 422.
+
+Because the Court cannot ground its holding in precedent,
+Page Proof Pending Publication
+it turns to abstract policy considerations. According to the
+majority, the focus of the Lanham Act cannot center on con-
+sumer confusion, despite Steele and the statute&#x27;s clear tex-
+tual clues, because any focus other than conduct is too uncer-
+tain and “would create headaches for lower courts.” Ante,
+at 425. The Court&#x27;s conclusion, however, is based on the in-
+correct assumption that “merely a likelihood of an effect in
+this country” would be suffcient to hold a defendant liable
+under the Act. Ante, at 426 (emphasis deleted). What the
+Lanham Act requires is a likelihood of confusion in the
+
+5
+
+It is true that Steele involved domestic conduct insofar as the defend-
+ant exported watch parts from the United States into Mexico in preparing
+to affx the infringing mark abroad. See
+
+344 U. S., at 286
+
+. Yet the act
+of exporting those watch parts with no affxed mark did not, without more,
+constitute an “illegal ac[t] within the United States.”
+
+Id., at 282, 287
+
+. In
+contrast, the defendant committed infringing acts abroad: “[I]n Mexico
+City [he] stamped his watches with `Bulova&#x27; and sold them as such.”
+
+Id.,
+at 285
+
+. The Court also did not hold that domestic exportation of un-
+marked product parts is necessary for the Lanham Act to cover foreign
+sales.
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+443
+
+Sotomayor, J., concurring in judgment
+
+United States, not some abstract and undefned “effect.”
+The likelihood-of-confusion test comes straight from the stat-
+ute&#x27;s text. As petitioners and the Court acknowledge, it
+is at the very core of the inquiry under §§ 32(1)(a) and
+43(a)(1)(A). See Brief for Petitioners 47–48; ante, at 423.
+Assessing likelihood of confusion may require a nuanced test,
+but it is the test that Congress chose and that courts al-
+ready apply.
+
+In addition, any plaintiff would need to do more than point
+to mere likelihood of confusion; as with any cause of action,
+the plaintiff must establish all necessary elements for recov-
+ery. For example, although “use in commerce” is not the
+statute&#x27;s focus, the statute still requires that the plaintiff es-
+tablish a “use in commerce.” §§ 1114(1)(a), 1125(a)(1)(A).
+As Steele shows, because “commerce” includes all commerce
+that Congress has the power to regulate, § 1127, some for-
+eign sales can fall under the statute&#x27;s reach. See also RJR
+Nabisco,
+
+579 U. S., at 344
+
+(the term “ `foreign commerce&#x27; ”
+Page Proof Pending Publication
+does not “mean literally all commerce occurring abroad,” but
+it includes “commerce directly involving the United States,”
+including “commerce between the United States and a for-
+eign country”).6 Plaintiffs must also generally show, for ex-
+ample, that their “injuries are proximately caused by viola-
+tions of the statute.” Lexmark Int&#x27;l, Inc. v. Static Control
+Components, Inc.,
+
+572 U. S. 118, 132
+
+(2014). The Court is
+thus mistaken that “abstract consumer confusion is suff-
+cient” to recover under the Lanham Act. Ante, at 427.
+
+The Court also incorrectly concludes that a test that fo-
+cuses on domestic consumer confusion conficts with the ter-
+ritoriality principle of trademark law. See ante, at 426–428.
+
+6
+
+Here, there is no dispute that the Lanham Act covers the products that
+petitioners sold directly into the United States. See Brief for Petitioners
+11, 41, 44–45. The dispute centers on products that petitioners sold
+abroad to foreign buyers. For a portion of those products, the foreign
+buyer designated the United States as the location where the products
+were intended to be used. Like the watches in Steele, those products
+thus “ended up in the United States.” Pet. for Cert. 6.
+444
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+That principle recognizes that a trademark has separate
+legal existence in each country where the mark “is regis-
+tered or legally recognized.” 5 McCarthy § 29:1, at 29–5;
+see Ingenohl v. Olsen & Co.,
+
+273 U. S. 541, 544
+
+(1927) (noting
+that a trademark secured in one country “depend[s] for its
+protection” there and “confer[s] no rights” elsewhere).
+Thus, to obtain the benefts that fow from trademark rights,
+such as the “right to a non-confused public,” the plaintiff
+must secure those rights in the country where it wants pro-
+tection. 1 McCarthy § 2:10, at 2–24.
+
+A focus on consumer confusion in the United States is con-
+sistent with that international system. That focus properly
+cabins the Act&#x27;s reach to foreign conduct that results in in-
+fringing products causing consumer confusion domestically
+while “leaving to foreign jurisdictions the authority to rem-
+edy confusion within their territories.” United States Brief
+25–26; see Brief for European Commission on Behalf of the
+European Union as Amicus Curiae 6 (“The test for infringe-
+Page Proof Pending Publication
+ment in the European Union, including in Germany, like the
+United States, assesses whether there is a likelihood of con-
+sumer confusion”). In other words, applying the Lanham
+Act to domestic consumer confusion promotes the benefts of
+U. S. trademark rights in the territory of the United States.
+
+The Court&#x27;s approach, by contrast, would absolve from lia-
+bility those defendants who sell infringing products abroad
+that reach the United States and confuse consumers here.
+That resulting consumer confusion in the United States,
+however, falls squarely within the scope of the interests that
+the Lanham Act seeks to protect.7
+
+7
+
+In today&#x27;s increasingly global marketplace, where goods travel through
+different countries, multinational brands have an online presence, and
+trademarks are not protected uniformly around the world, limiting the
+Lanham Act to purely domestic activities leaves U. S. trademark owners
+without adequate protection. Cf. McBee,
+
+417 F. 3d, at 119
+
+(noting that
+“global piracy of American goods is a major problem for American compa-
+nies,” and absent some enforcement over foreign activities, “there is a
+risk” that “violators will either take advantage of international coordina-
+tion problems or hide in countries without effcacious . . . trademark laws,
+
+Cite as:
+
+600 U. S. 412
+
+(2023)
+
+445
+
+Sotomayor, J., concurring in judgment
+
+The Court&#x27;s arguments about the impending “interna-
+tional discord” that will result from the Government&#x27;s ap-
+proach are simply overblown. Ante, at 426 (internal quota-
+tion marks omitted). There is no evidence that Steele, which
+is consistent with a focus on domestic consumer confusion,
+has created any international tension since it was decided
+more than 70 years ago. Moreover, as even petitioners ac-
+knowledge, purely foreign sales with no connection to the
+United States are unlikely to confuse consumers domesti-
+cally. See Brief for Petitioners 44. Foreign companies
+with purely foreign operations also have at their disposal
+important defenses grounded in due process and interna-
+tional comity principles, including the ability to dismiss a
+case in the United States for lack of personal jurisdiction or
+on the ground of forum non conveniens. See, e. g., Piper
+Aircraft Co. v. Reyno,
+
+454 U. S. 235
+
+, 257–261 (1981).8
+
+Finally, the Court relies upon the amicus brief fled by the
+European Commission in support of its concern about the
+Page Proof Pending Publication
+risk of international “tension” that the Government&#x27;s posi-
+tion supposedly creates. Ante, at 427. The European Com-
+
+thereby avoiding legal authority”). To be sure, the Court today does not
+address whether a defendant operating abroad who sells goods that reach
+the United States can be held liable under the Lanham Act pursuant to
+contributory liability principles. See Tr. of Oral Arg. 7–8, 20–21. Still,
+today&#x27;s decision signifcantly waters down protections for U. S. trademark
+owners. It is now up to Congress to correct the Court&#x27;s limited reading
+of the Act.
+
+8
+
+The Court incorrectly suggests that the Government&#x27;s position will
+sweep in foreign defendants with only a minimal connection to the United
+States. Ante, at 426. In this case, for example, the District Court con-
+cluded that personal jurisdiction was proper based on a forum selection
+clause in the parties&#x27; distribution agreement, which named Oklahoma as
+the forum of choice, and because petitioners purposefully directed their
+activities at the United States. Hetronic Int&#x27;l, Inc. v. Hetronic Germany
+GmbH,
+
+2015 WL 5569035  , *1–*3 (WD Okla., Sept. 22, 2015); Hetronic Int&#x27;l,
+Inc. v. Hetronic Germany GmbH,
+
+2015 WL 6835428  , *2 (WD Okla., Nov.
+6, 2015). The Tenth Circuit affrmed that determination, Hetronic Int&#x27;l,
+Inc. v. Hetronic Germany GmbH,
+
+10 F. 4th 1016  , 1027–1032 (2021), which
+petitioners do not challenge before this Court.
+446
+
+ABITRON AUSTRIA GmbH v. HETRONIC INT&#x27;L, INC.
+
+Sotomayor, J., concurring in judgment
+
+mission fled its brief in support of neither party, however,
+in line with the Solicitor General&#x27;s view that a focus on con-
+sumer confusion provides a more balanced approach that re-
+spects international relations while protecting against trade-
+mark infringement domestically. No “sovereign nation”
+fled its brief in support of petitioners&#x27; (and the Court&#x27;s) re-
+stricted view of step two of the extraterritoriality analysis.
+
+Ibid.
+
+And there is no “tension” in any event. What the
+European Commission “warns this Court against,” ibid., is
+adopting respondent&#x27;s sweeping view that all foreign uses
+that confuse consumers abroad fall under the scope of the
+Act. See Brief for European Commission on Behalf of the
+European Union as Amicus Curiae 6 (explaining that “in-
+fringement” occurs in the European Union when there is “a
+likelihood of consumer confusion” there).
+
+*
+
+*
+
+*
+
+The Lanham Act covers petitioners&#x27; activities abroad so
+Page
+
+ProofcanPending
+long as respondent  show that those Publication
+
+activities are “likely
+to cause confusion, or to cause mistake, or to deceive” in the
+United States and can prove all elements necessary to es-
+tablish liability under the Act.
+
+15 U. S. C. §§ 1114  (1)(a),
+1125(a)(1)(A). Because the courts below did not apply that
+test, I agree vacatur and remand is required. The Court&#x27;s
+opinion, however, instructs the court on remand to apply a
+test that is not supported by either the Lanham Act or this
+Court&#x27;s traditional two-step extraterritoriality framework.
+I therefore concur only in the judgment.9
+
+9
+
+The jury returned a verdict for respondent on all counts in the com-
+plaint, including the breach of contract and tort claims under state law,
+and awarded respondent more than $115 million in damages. See
+
+id., at
+1027  ; App. to Pet. for Cert. 134a–137a. The Court&#x27;s decision today on the
+claims under the Lanham Act does not affect the relief granted on other
+claims, which petitioners do not challenge before this Court.
+
+Reporter’s Note
+
+The attached opinion has been revised to refect the usual publication
+and citation style of the United States Reports. The revised pagination
+makes available the offcial United States Reports citation in advance of
+publication. The syllabus has been prepared by the Reporter of Decisions
+Page Proof Pending Publication
+for the convenience of the reader and constitutes no part of the opinion of
+the Court. A list of counsel who argued or fled briefs in this case, and
+who were members of the bar of this Court at the time this case was
+argued, has been inserted following the syllabus. Other revisions may
+include adjustments to formatting, captions, citation form, and any errant
+punctuation. The following additional edits were made:
+
+None

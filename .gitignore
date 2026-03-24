@@ -1,0 +1,14 @@
+# Local SQLite DB used by Chroma
+data/chroma/chroma.sqlite3
+
+# Python virtual environments
+backend/venv/
+
+# Node dependencies
+frontend/node_modules/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store

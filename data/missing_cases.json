@@ -1,0 +1,2627 @@
+[
+  {
+    "name": "ALICE CORP. PTY. LTD. v. CLS BANK INT'L",
+    "year": 2013,
+    "decision_date": "2014-06-19",
+    "docket_num": "13-298",
+    "us_cite": "573 U.S. 208"
+  },
+  {
+    "name": "UTIL. AIR REGULATORY GROUP v. EPA",
+    "year": 2013,
+    "decision_date": "2014-06-23",
+    "docket_num": "12-1146",
+    "us_cite": "573 U.S. 302"
+  },
+  {
+    "name": "COMPTROLLER OF THE TREASURY v. WYNNE",
+    "year": 2014,
+    "decision_date": "2015-05-18",
+    "docket_num": "13-485",
+    "us_cite": "575 U.S. 542"
+  },
+  {
+    "name": "DART CHEROKEE BASIN OPERATING CO., LLC v. OWENS",
+    "year": 2014,
+    "decision_date": "2014-12-15",
+    "docket_num": "13-719",
+    "us_cite": "574 U.S. 81"
+  },
+  {
+    "name": "DEP'T OF HOMELAND SEC. v. MACLEAN",
+    "year": 2014,
+    "decision_date": "2015-01-21",
+    "docket_num": "13-894",
+    "us_cite": "574 U.S. 383"
+  },
+  {
+    "name": "DIRECT MKTG. ASS'N v. BROHL",
+    "year": 2014,
+    "decision_date": "2015-03-03",
+    "docket_num": "13-1032",
+    "us_cite": "575 U.S. 1"
+  },
+  {
+    "name": "DOT v. ASS'N OF AM. R.R.",
+    "year": 2014,
+    "decision_date": "2015-03-09",
+    "docket_num": "13-1080",
+    "us_cite": "575 U.S. 43"
+  },
+  {
+    "name": "EQUAL EMPLOYMENT OPPORTUNITY COMMISSION v. ABERCROMBIE & FITCH STORES, INC.",
+    "year": 2014,
+    "decision_date": "2015-06-01",
+    "docket_num": "14-86",
+    "us_cite": "575 U.S. 768"
+  },
+  {
+    "name": "GELBOIM v. BANK OF AM. CORP.",
+    "year": 2014,
+    "decision_date": "2015-01-21",
+    "docket_num": "13-1174",
+    "us_cite": "574 U.S. 405"
+  },
+  {
+    "name": "HANA FINANCIAL, INC. v. HANA BANK",
+    "year": 2014,
+    "decision_date": "2015-01-21",
+    "docket_num": "13-1211",
+    "us_cite": "574 U.S. 418"
+  },
+  {
+    "name": "HOLT v. HOBBS",
+    "year": 2014,
+    "decision_date": "2015-01-20",
+    "docket_num": "13-6827",
+    "us_cite": "574 U.S. 352"
+  },
+  {
+    "name": "INTEGRITY STAFFING SOLUTIONS, INC. v. BUSK",
+    "year": 2014,
+    "decision_date": "2014-12-09",
+    "docket_num": "13-433",
+    "us_cite": "574 U.S. 27"
+  },
+  {
+    "name": "JEREMY CARROLL v. ANDREW CARMAN, ET UX",
+    "year": 2014,
+    "decision_date": "2014-11-10",
+    "docket_num": "14-212",
+    "us_cite": "574 U.S. 13"
+  },
+  {
+    "name": "KELLOGG BROWN & ROOT SERVICES, INC. v. UNITED STATES EX REL. CARTER",
+    "year": 2014,
+    "decision_date": "2015-05-26",
+    "docket_num": "12-1497",
+    "us_cite": "575 U.S. 650"
+  },
+  {
+    "name": "KIMBLE v. MARVEL ENTERPRISES, INC.",
+    "year": 2014,
+    "decision_date": "2015-06-22",
+    "docket_num": "13-720",
+    "us_cite": "576 U.S. 466"
+  },
+  {
+    "name": "KING v. BURWELL",
+    "year": 2014,
+    "decision_date": "2015-06-25",
+    "docket_num": "14-114",
+    "us_cite": "576 U.S. 473"
+  },
+  {
+    "name": "M&G POLYMERS USA, LLC v. TACKETT",
+    "year": 2014,
+    "decision_date": "2015-01-26",
+    "docket_num": "13-1010",
+    "us_cite": "574 U.S. 427"
+  },
+  {
+    "name": "MACH MINING, LLC, v. EQUAL EMPLOYMENT OPPORTUNITY COMMISSION",
+    "year": 2014,
+    "decision_date": "2015-04-29",
+    "docket_num": "13-1019",
+    "us_cite": "575 U.S. 480"
+  },
+  {
+    "name": "MATA v. LYNCH",
+    "year": 2014,
+    "decision_date": "2015-06-15",
+    "docket_num": "14-185",
+    "us_cite": "576 U.S. 143"
+  },
+  {
+    "name": "NC BD. OF DENTAL EXAMINERS v. FTC",
+    "year": 2014,
+    "decision_date": "2015-02-25",
+    "docket_num": "13-534",
+    "us_cite": "574 U.S. 494"
+  },
+  {
+    "name": "OHIO v. CLARK",
+    "year": 2014,
+    "decision_date": "2015-06-18",
+    "docket_num": "13-1352",
+    "us_cite": "576 U.S. 237"
+  },
+  {
+    "name": "PATRICK GLEBE, SUPERINTENDENT, STAFFORD CREEK CORRECTIONS CENTER v. JOSHUA JAMES FROST",
+    "year": 2014,
+    "decision_date": "2014-11-17",
+    "docket_num": "14\u201395",
+    "us_cite": "574 U.S. 21"
+  },
+  {
+    "name": "RAUL LOPEZ, WARDEN v. MARVIN VERNIS SMITH",
+    "year": 2014,
+    "decision_date": "2014-10-06",
+    "docket_num": "13-946",
+    "us_cite": "574 U.S. 1"
+  },
+  {
+    "name": "REED v. TOWN OF GILBERT",
+    "year": 2014,
+    "decision_date": "2015-06-18",
+    "docket_num": "13-502",
+    "us_cite": "576 U.S. 155"
+  },
+  {
+    "name": "T MOBILE SOUTH, LLC v. CITY OF ROSWELL, GEORGIA.",
+    "year": 2014,
+    "decision_date": "2015-01-14",
+    "docket_num": "13-975",
+    "us_cite": "574 U.S. 293"
+  },
+  {
+    "name": "TEVA PHARMS. USA, INC. v. SANDOZ, INC.",
+    "year": 2014,
+    "decision_date": "2015-01-20",
+    "docket_num": "13-854",
+    "us_cite": "574 U.S. 318"
+  },
+  {
+    "name": "TEXAS DEPARTMENT OF HOUSING AND COMMUNITY AFFAIRS v. INCLUSIVE COMMUNITIES PROJECT, INC.",
+    "year": 2014,
+    "decision_date": "2015-06-25",
+    "docket_num": "13-1371",
+    "us_cite": "576 U.S. 519"
+  },
+  {
+    "name": "TRACEY L. JOHNSON, et al. v. CITY OF SHELBY, MISSISSIPPI",
+    "year": 2014,
+    "decision_date": "2014-11-10",
+    "docket_num": "13\u20131318",
+    "us_cite": "574 U.S. 10"
+  },
+  {
+    "name": "UNITED STATES v. KWAI FUN WONG",
+    "year": 2014,
+    "decision_date": "2015-04-22",
+    "docket_num": "13-1074",
+    "us_cite": "575 U.S. 402"
+  },
+  {
+    "name": "WELLNESS INTERNATIONAL NETWORK, LIMITED v. SHARIF",
+    "year": 2014,
+    "decision_date": "2015-05-26",
+    "docket_num": "13-935",
+    "us_cite": "575 U.S. 665"
+  },
+  {
+    "name": "AMERICOLD LOGISTICS, LLC, v. CONAGRA FOODS, INC.",
+    "year": 2015,
+    "decision_date": "2016-03-07",
+    "docket_num": "14-1382",
+    "us_cite": "577 U.S. 378"
+  },
+  {
+    "name": "AMGEN INC., et al., PETITIONERS v. STEVE HARRIS, et al.",
+    "year": 2015,
+    "decision_date": "2016-01-25",
+    "docket_num": "15-278",
+    "us_cite": "577 U.S. 308"
+  },
+  {
+    "name": "BANK MARKAZI v. PETERSON",
+    "year": 2015,
+    "decision_date": "2016-04-20",
+    "docket_num": "14-770",
+    "us_cite": "578 U.S. 212"
+  },
+  {
+    "name": "CALIFORNIA FRANCHISE TAX BOARD v. HYATT",
+    "year": 2015,
+    "decision_date": "2016-04-19",
+    "docket_num": "14-1175",
+    "us_cite": "578 U.S. 171"
+  },
+  {
+    "name": "CAMPBELL-EWALD CO. v. GOMEZ",
+    "year": 2015,
+    "decision_date": "2016-01-20",
+    "docket_num": "14-857",
+    "us_cite": "577 U.S. 153"
+  },
+  {
+    "name": "CHADRIN LEE MULLENIX, PETITIONER v. BEATRICE LUNA, INDIVIDUALLY AND AS REPRESENTATIVE OF THE ESTATE OF ISRAEL LEIJA, JR., et al.",
+    "year": 2015,
+    "decision_date": "2015-11-09",
+    "docket_num": "14-1143",
+    "us_cite": "577 U.S. 7"
+  },
+  {
+    "name": "CRST VAN EXPEDITED, INC. v. EQUAL EMPLOYMENT OPPORTUNITY COMMISSION",
+    "year": 2015,
+    "decision_date": "2016-05-19",
+    "docket_num": "14-1375",
+    "us_cite": "578 U.S. 419"
+  },
+  {
+    "name": "CUOZZO SPEED TECHNOLOGIES, LLC v. LEE",
+    "year": 2015,
+    "decision_date": "2016-06-20",
+    "docket_num": "15-446",
+    "us_cite": "579 U.S. 261"
+  },
+  {
+    "name": "DEBORAH K. JOHNSON, WARDEN v. DONNA KAY LEE",
+    "year": 2015,
+    "decision_date": "2016-05-31",
+    "docket_num": "15-789",
+    "us_cite": "578 U.S. 605"
+  },
+  {
+    "name": "DOLLAR GENERAL CORPORATION v. MISSISSIPPI BAND OF CHOCTAW INDIANS",
+    "year": 2015,
+    "decision_date": "2016-06-23",
+    "docket_num": "13-1496",
+    "us_cite": "579 U.S. 545"
+  },
+  {
+    "name": "DUNCAN v. OWENS",
+    "year": 2015,
+    "decision_date": "2016-01-20",
+    "docket_num": "14-1516",
+    "us_cite": "577 U.S. 189"
+  },
+  {
+    "name": "ENCINO MOTORCARS, LLC v. NAVARRO",
+    "year": 2015,
+    "decision_date": "2016-06-20",
+    "docket_num": "15-415",
+    "us_cite": "579 U.S. 211"
+  },
+  {
+    "name": "FEDERAL ENERGY REGULATORY COMMISSION v. ELECTRIC POWER SUPPLY ASSOCIATION",
+    "year": 2015,
+    "decision_date": "2016-01-25",
+    "docket_num": "14-840",
+    "us_cite": "577 U.S. 260"
+  },
+  {
+    "name": "FRIEDRICHS v. CALIFORNIA TEACHERS ASSOCIATION",
+    "year": 2015,
+    "decision_date": "2016-03-29",
+    "docket_num": "14-915",
+    "us_cite": "578 U.S. 1"
+  },
+  {
+    "name": "HALO ELECTRONICS v. PULSE ELECTRONICS",
+    "year": 2015,
+    "decision_date": "2016-06-13",
+    "docket_num": "14-1513",
+    "us_cite": "579 U.S. 93"
+  },
+  {
+    "name": "HAWKINS v. COMMUNITY BANK OF RAYMORE",
+    "year": 2015,
+    "decision_date": "2016-03-22",
+    "docket_num": "14-520",
+    "us_cite": "577 U.S. 495"
+  },
+  {
+    "name": "HUSKY INTERNATIONAL ELECTRONICS, INC., v. RITZ",
+    "year": 2015,
+    "decision_date": "2016-05-16",
+    "docket_num": "15-145",
+    "us_cite": "578 U.S. 355"
+  },
+  {
+    "name": "JEFFREY WOODS, WARDEN, PETITIONER v. TIMOTHY ETHERTON",
+    "year": 2015,
+    "decision_date": "2016-04-04",
+    "docket_num": "15-723",
+    "us_cite": "578 U.S. 113"
+  },
+  {
+    "name": "KINGDOMWARE TECHNOLOGIES, INC., v. UNITED STATES",
+    "year": 2015,
+    "decision_date": "2016-06-16",
+    "docket_num": "14-916",
+    "us_cite": "579 U.S. 162"
+  },
+  {
+    "name": "LUIS v. UNITED STATES",
+    "year": 2015,
+    "decision_date": "2016-03-30",
+    "docket_num": "14-419",
+    "us_cite": "578 U.S. 5"
+  },
+  {
+    "name": "LUNA TORRES v. LYNCH",
+    "year": 2015,
+    "decision_date": "2016-05-19",
+    "docket_num": "14-1096",
+    "us_cite": "578 U.S. 452"
+  },
+  {
+    "name": "MARYLAND, PETITIONER v. JAMES KULBICKI",
+    "year": 2015,
+    "decision_date": "2015-10-05",
+    "docket_num": "14-848",
+    "us_cite": "577 U.S. 1"
+  },
+  {
+    "name": "MELENE JAMES v. CITY OF BOISE, IDAHO, et al.",
+    "year": 2015,
+    "decision_date": "2016-01-25",
+    "docket_num": "15-493",
+    "us_cite": "577 U.S. 306"
+  },
+  {
+    "name": "MENOMINEE INDIAN TRIBE OF WISCONSIN v. UNITED STATES",
+    "year": 2015,
+    "decision_date": "2016-01-25",
+    "docket_num": "14-510",
+    "us_cite": "577 U.S. 250"
+  },
+  {
+    "name": "MERRILL LYNCH, PIERCE, FENNER & SMITH, INC. v. MANNING",
+    "year": 2015,
+    "decision_date": "2016-05-16",
+    "docket_num": "14-1132",
+    "us_cite": "578 U.S. 374"
+  },
+  {
+    "name": "OBB PERSONENVERKEHR AG v. SACHS",
+    "year": 2015,
+    "decision_date": "2015-12-01",
+    "docket_num": "13-1067",
+    "us_cite": "577 U.S. 27"
+  },
+  {
+    "name": "PUERTO RICO v. FRANKLIN CALIFORNIA TAX FREE TRUST",
+    "year": 2015,
+    "decision_date": "2016-06-13",
+    "docket_num": "15-233",
+    "us_cite": "579 U.S. 115"
+  },
+  {
+    "name": "PUERTO RICO v. SANCHEZ VALLE",
+    "year": 2015,
+    "decision_date": "2016-06-09",
+    "docket_num": "15-108",
+    "us_cite": "579 U.S. 59"
+  },
+  {
+    "name": "RANDY WHITE, WARDEN, PETITIONER v. ROGER L. WHEELER",
+    "year": 2015,
+    "decision_date": "2015-12-14",
+    "docket_num": "14-1372",
+    "us_cite": "577 U.S. 73"
+  },
+  {
+    "name": "RJR NABISCO INC. v. EUROPEAN COMMUNITY",
+    "year": 2015,
+    "decision_date": "2016-06-20",
+    "docket_num": "15-138",
+    "us_cite": "579 U.S. 325"
+  },
+  {
+    "name": "ROSS v. BLAKE",
+    "year": 2015,
+    "decision_date": "2016-06-06",
+    "docket_num": "15-339",
+    "us_cite": "578 U.S. 632"
+  },
+  {
+    "name": "SCOTT KERNAN, SECRETARY, CALIFORNIA DEPARTMENT OF CORRECTIONS AND REHABILITATION v. ANTONIO A. HINOJOSA",
+    "year": 2015,
+    "decision_date": "2016-05-16",
+    "docket_num": "15-833",
+    "us_cite": "578 U.S. 412"
+  },
+  {
+    "name": "SHAWN PATRICK LYNCH v. ARIZONA",
+    "year": 2015,
+    "decision_date": "2016-05-31",
+    "docket_num": "15-8366",
+    "us_cite": "578 U.S. 613"
+  },
+  {
+    "name": "STATE OF MONTANA v. STATE OF WYOMING AND STATE OF NORTH DAKOTA",
+    "year": 2015,
+    "decision_date": "2016-03-21",
+    "docket_num": "No. 137, Orig.",
+    "us_cite": "577 U.S. 423"
+  },
+  {
+    "name": "TYSON FOODS, INC., v. BOUAPHAKEO",
+    "year": 2015,
+    "decision_date": "2016-03-22",
+    "docket_num": "14-1146",
+    "us_cite": "577 U.S. 442"
+  },
+  {
+    "name": "UNITED STATES ARMY CORP OF ENGINEERS v. HAWKES CO., INC.",
+    "year": 2015,
+    "decision_date": "2016-05-31",
+    "docket_num": "15-290",
+    "us_cite": "578 U.S. 590"
+  },
+  {
+    "name": "UNITED STATES v. BRYANT",
+    "year": 2015,
+    "decision_date": "2016-06-13",
+    "docket_num": "15-420",
+    "us_cite": "579 U.S. 140"
+  },
+  {
+    "name": "UNITED STATES v. TEXAS",
+    "year": 2015,
+    "decision_date": "2016-06-23",
+    "docket_num": "15-674",
+    "us_cite": "579 U.S. 547"
+  },
+  {
+    "name": "UNIVERSAL HEALTH SERVICES, INC. v. ESCOBAR, JULIO, ET AL",
+    "year": 2015,
+    "decision_date": "2016-06-16",
+    "docket_num": "15-7",
+    "us_cite": "579 U.S. 176"
+  },
+  {
+    "name": "UTAH v. STRIEFF",
+    "year": 2015,
+    "decision_date": "2016-06-20",
+    "docket_num": "14-1373",
+    "us_cite": "579 U.S. 232"
+  },
+  {
+    "name": "VL v. EL",
+    "year": 2015,
+    "decision_date": "2016-03-07",
+    "docket_num": "15-648",
+    "us_cite": "577 U.S. 464"
+  },
+  {
+    "name": "WHOLE WOMAN'S HEALTH v. HELLERSTEDT",
+    "year": 2015,
+    "decision_date": "2016-06-27",
+    "docket_num": "15-274",
+    "us_cite": "579 U.S. 582"
+  },
+  {
+    "name": "ADVOCATE HEALTH CARE NETWORK v. STAPLETON",
+    "year": 2016,
+    "decision_date": "2017-06-05",
+    "docket_num": "16-74",
+    "us_cite": null
+  },
+  {
+    "name": "BANK OF AMERICA CORP. v. CITY OF MIAMI, FLORIDA",
+    "year": 2016,
+    "decision_date": "2017-05-01",
+    "docket_num": "15-1111",
+    "us_cite": null
+  },
+  {
+    "name": "BNSF RAILWAY CO. v. TYRRELL",
+    "year": 2016,
+    "decision_date": "2017-05-30",
+    "docket_num": "16-405",
+    "us_cite": null
+  },
+  {
+    "name": "BOLIVARIAN REPUBLIC OF VENEZUELA  v. HELMERICH & PAYNE INTERNATIONAL DRILLING CO.",
+    "year": 2016,
+    "decision_date": "2017-05-01",
+    "docket_num": "15-423",
+    "us_cite": null
+  },
+  {
+    "name": "BRISTOL-MYERS SQUIBB CO. v. SUPERIOR COURT OF CA.",
+    "year": 2016,
+    "decision_date": "2017-06-19",
+    "docket_num": "16-466",
+    "us_cite": null
+  },
+  {
+    "name": "BUCK v. DAVIS",
+    "year": 2016,
+    "decision_date": "2017-02-22",
+    "docket_num": "15-8049",
+    "us_cite": null
+  },
+  {
+    "name": "CAL PUBLIC EMPLOYEES' RETIREMENT SYS. v. ANZ SECURITIES",
+    "year": 2016,
+    "decision_date": "2017-06-26",
+    "docket_num": "16-373",
+    "us_cite": null
+  },
+  {
+    "name": "CHARLOTTE JENKINS, WARDEN v. PERCY HUTTON",
+    "year": 2016,
+    "decision_date": "2017-06-19",
+    "docket_num": "16-1116",
+    "us_cite": null
+  },
+  {
+    "name": "COVENTRY HEALTH CARE OF MISSOURI v. NEVILS",
+    "year": 2016,
+    "decision_date": "2017-04-18",
+    "docket_num": "16-149",
+    "us_cite": null
+  },
+  {
+    "name": "CTY. OF LOS ANGELES v. MENDEZ",
+    "year": 2016,
+    "decision_date": "2017-05-30",
+    "docket_num": "16-369",
+    "us_cite": null
+  },
+  {
+    "name": "DEAN v. UNITED STATES",
+    "year": 2016,
+    "decision_date": "2017-04-03",
+    "docket_num": "15-9260",
+    "us_cite": null
+  },
+  {
+    "name": "ENDREW F. v. DOUGLAS CNTY. SCH. DIST. RE-1",
+    "year": 2016,
+    "decision_date": "2017-03-22",
+    "docket_num": "15-827",
+    "us_cite": null
+  },
+  {
+    "name": "EXPRESSIONS HAIR DESIGN v. SCHNEIDERMAN",
+    "year": 2016,
+    "decision_date": "2017-03-29",
+    "docket_num": "15-1391",
+    "us_cite": null
+  },
+  {
+    "name": "FRY v. NAPOLEON COMMUNITY SCHOOLS",
+    "year": 2016,
+    "decision_date": "2017-02-22",
+    "docket_num": "15-497",
+    "us_cite": null
+  },
+  {
+    "name": "GOODYEAR TIRE & RUBBER CO. v. HAEGER",
+    "year": 2016,
+    "decision_date": "2017-04-18",
+    "docket_num": "15-1406",
+    "us_cite": null
+  },
+  {
+    "name": "IMPRESSION PRODUCTS v. LEXMARK INTERNATIONAL",
+    "year": 2016,
+    "decision_date": "2017-05-30",
+    "docket_num": "15-1189",
+    "us_cite": null
+  },
+  {
+    "name": "KINDRED NURSING CENTERS v. CLARK",
+    "year": 2016,
+    "decision_date": "2017-05-15",
+    "docket_num": "16-32",
+    "us_cite": null
+  },
+  {
+    "name": "LEE v. UNITED STATES",
+    "year": 2016,
+    "decision_date": "2017-06-23",
+    "docket_num": "16-327",
+    "us_cite": null
+  },
+  {
+    "name": "LIFE TECHNOLOGIES CORP. v. PROMEGA CORP.",
+    "year": 2016,
+    "decision_date": "2017-02-22",
+    "docket_num": "14-1538",
+    "us_cite": null
+  },
+  {
+    "name": "MCLANE COMPANY v. EEOC",
+    "year": 2016,
+    "decision_date": "2017-04-03",
+    "docket_num": "15-1248",
+    "us_cite": null
+  },
+  {
+    "name": "MICHAEL DAMON RIPPO, PETITIONER v. RENEE BAKER, WARDEN",
+    "year": 2016,
+    "decision_date": "2017-03-06",
+    "docket_num": "16-6316",
+    "us_cite": null
+  },
+  {
+    "name": "MICROSOFT CORP. v. BAKER",
+    "year": 2016,
+    "decision_date": "2017-06-12",
+    "docket_num": "15-457",
+    "us_cite": null
+  },
+  {
+    "name": "MIDLAND FUNDING LLC v. JOHNSON",
+    "year": 2016,
+    "decision_date": "2017-05-15",
+    "docket_num": "16-348",
+    "us_cite": null
+  },
+  {
+    "name": "MURR v. WISCONSIN",
+    "year": 2016,
+    "decision_date": "2017-06-23",
+    "docket_num": "15-214",
+    "us_cite": null
+  },
+  {
+    "name": "NLRB v. SW GENERAL, INC.",
+    "year": 2016,
+    "decision_date": "2017-03-21",
+    "docket_num": "15-1251",
+    "us_cite": null
+  },
+  {
+    "name": "NORTH CAROLINA v. COVINGTON",
+    "year": 2016,
+    "decision_date": "2017-06-05",
+    "docket_num": "16-1023",
+    "us_cite": null
+  },
+  {
+    "name": "SAMSUNG ELECTRONICS v. APPLE",
+    "year": 2016,
+    "decision_date": "2016-12-06",
+    "docket_num": "15-777",
+    "us_cite": null
+  },
+  {
+    "name": "SCA HYGIENE PRODS. AKTIEBOLAG v. FIRST QUALITY BABY PRODS., LLC",
+    "year": 2016,
+    "decision_date": "2017-03-21",
+    "docket_num": "15-927",
+    "us_cite": null
+  },
+  {
+    "name": "SESSIONS, ATT'Y GEN. v. MORALES-SANTANA",
+    "year": 2016,
+    "decision_date": "2017-06-12",
+    "docket_num": "15-1191",
+    "us_cite": null
+  },
+  {
+    "name": "SHAW v. UNITED STATES",
+    "year": 2016,
+    "decision_date": "2016-12-12",
+    "docket_num": "15-5991",
+    "us_cite": null
+  },
+  {
+    "name": "STAR ATHLETICA, L.L.C. v. VARSITY BRANDS, INC.",
+    "year": 2016,
+    "decision_date": "2017-03-22",
+    "docket_num": "15-866",
+    "us_cite": null
+  },
+  {
+    "name": "STATE FARM FIRE & CASUALTY CO. v. UNITED STATES, EX REL RIGSBY",
+    "year": 2016,
+    "decision_date": "2016-12-06",
+    "docket_num": "15-513",
+    "us_cite": null
+  },
+  {
+    "name": "TC HEARTLAND LLC v. KRAFT FOODS GROUP BRANDS",
+    "year": 2016,
+    "decision_date": "2017-05-22",
+    "docket_num": "16-341",
+    "us_cite": null
+  },
+  {
+    "name": "TOWN OF CHESTER v. LAROE ESTATES",
+    "year": 2016,
+    "decision_date": "2017-06-05",
+    "docket_num": "16-605",
+    "us_cite": null
+  },
+  {
+    "name": "TRINITY LUTHERAN CHURCH v. COMER, DIRECTOR, MISSOURI DEPARTMENT OF NATURAL RESOURCES",
+    "year": 2016,
+    "decision_date": "2017-06-26",
+    "docket_num": "15-577",
+    "us_cite": null
+  },
+  {
+    "name": "VIRGINIA, et al. v. DENNIS LEBLANC",
+    "year": 2016,
+    "decision_date": "2017-06-12",
+    "docket_num": "16-1177",
+    "us_cite": null
+  },
+  {
+    "name": "WATER SPLASH, INC. v. MENON",
+    "year": 2016,
+    "decision_date": "2017-05-22",
+    "docket_num": "16-254",
+    "us_cite": null
+  },
+  {
+    "name": "ANIMAL SCIENCE PRODUCTS v. HEBEI WELCOME PHARMACEUTICAL CO.",
+    "year": 2017,
+    "decision_date": "2018-06-14",
+    "docket_num": "16-1220",
+    "us_cite": null
+  },
+  {
+    "name": "AZAR v. GARZA",
+    "year": 2017,
+    "decision_date": "2018-06-04",
+    "docket_num": "17-654",
+    "us_cite": null
+  },
+  {
+    "name": "BENISEK v. LAMONE",
+    "year": 2017,
+    "decision_date": "2018-06-18",
+    "docket_num": "17-333",
+    "us_cite": null
+  },
+  {
+    "name": "BYRD v. UNITED STATES",
+    "year": 2017,
+    "decision_date": "2018-05-14",
+    "docket_num": "16-1371",
+    "us_cite": null
+  },
+  {
+    "name": "CHINA AGRITECH, INC. v. RESH",
+    "year": 2017,
+    "decision_date": "2018-06-11",
+    "docket_num": "17-432",
+    "us_cite": null
+  },
+  {
+    "name": "CITY OF HAYS, KANSAS v. VOGT",
+    "year": 2017,
+    "decision_date": "2018-05-29",
+    "docket_num": "16-1495",
+    "us_cite": null
+  },
+  {
+    "name": "CNH INDUSTRIAL NV v. REESE",
+    "year": 2017,
+    "decision_date": "2018-02-20",
+    "docket_num": "17-515",
+    "us_cite": null
+  },
+  {
+    "name": "COX v. UNITED STATES",
+    "year": 2017,
+    "decision_date": "2018-06-22",
+    "docket_num": "16-1017",
+    "us_cite": null
+  },
+  {
+    "name": "CYAN v. BEAVER COUNTY EMPLOYEES RETIREMENT FUND",
+    "year": 2017,
+    "decision_date": "2018-03-20",
+    "docket_num": "15-1439",
+    "us_cite": null
+  },
+  {
+    "name": "DALMAZZI v. UNITED STATES",
+    "year": 2017,
+    "decision_date": "2018-06-22",
+    "docket_num": "16-961",
+    "us_cite": null
+  },
+  {
+    "name": "DIGITAL REALTY TRUST v. SOMERS",
+    "year": 2017,
+    "decision_date": "2018-02-21",
+    "docket_num": "16-1276",
+    "us_cite": null
+  },
+  {
+    "name": "DISTRICT OF COLUMBIA v. WESBY",
+    "year": 2017,
+    "decision_date": "2018-01-22",
+    "docket_num": "15-1485",
+    "us_cite": null
+  },
+  {
+    "name": "DUNN v. MADISON",
+    "year": 2017,
+    "decision_date": "2017-11-06",
+    "docket_num": "17-193",
+    "us_cite": null
+  },
+  {
+    "name": "EPIC SYSTEMS CORP. v. LEWIS",
+    "year": 2017,
+    "decision_date": "2018-05-21",
+    "docket_num": "16-285",
+    "us_cite": null
+  },
+  {
+    "name": "GILL v. WHITFORD",
+    "year": 2017,
+    "decision_date": "2018-06-18",
+    "docket_num": "16-1161",
+    "us_cite": null
+  },
+  {
+    "name": "HALL v. HALL",
+    "year": 2017,
+    "decision_date": "2018-03-27",
+    "docket_num": "16-1150",
+    "us_cite": null
+  },
+  {
+    "name": "LAMAR, ARCHER & COFRIN v. APPLING",
+    "year": 2017,
+    "decision_date": "2018-06-04",
+    "docket_num": "16-1215",
+    "us_cite": null
+  },
+  {
+    "name": "MASTERPIECE CAKESHOP, LTD. v. COLORADO CIVIL RIGHTS COMMISSION",
+    "year": 2017,
+    "decision_date": "2018-06-04",
+    "docket_num": "16-111",
+    "us_cite": null
+  },
+  {
+    "name": "MERIT MANAGEMENT GROUP, LP v. FTI CONSULTING, INC",
+    "year": 2017,
+    "decision_date": "2018-02-27",
+    "docket_num": "16-784",
+    "us_cite": null
+  },
+  {
+    "name": "MINNESOTA VOTERS ALLIANCE v. MANSKY",
+    "year": 2017,
+    "decision_date": "2018-06-14",
+    "docket_num": "16-1435",
+    "us_cite": null
+  },
+  {
+    "name": "NATIONAL ASSOCIATION OF MANUFACTURERS v. DEPARTMENT OF DEFENSE",
+    "year": 2017,
+    "decision_date": "2018-01-22",
+    "docket_num": "16-299",
+    "us_cite": null
+  },
+  {
+    "name": "NATIONAL INSTITUTE OF FAMILY AND LIFE ADVOCATES v. BECERRA",
+    "year": 2017,
+    "decision_date": "2018-06-26",
+    "docket_num": "16-1140",
+    "us_cite": null
+  },
+  {
+    "name": "OHIO v. AMERICAN EXPRESS CO.",
+    "year": 2017,
+    "decision_date": "2018-06-25",
+    "docket_num": "16-1454",
+    "us_cite": null
+  },
+  {
+    "name": "OIL STATES ENERGY SERVICES, LLC v. GREENE\u2019S ENERGY GROUP, LLC",
+    "year": 2017,
+    "decision_date": "2018-04-24",
+    "docket_num": "16-712",
+    "us_cite": null
+  },
+  {
+    "name": "PEREIRA v. SESSIONS, ATT'Y GEN.",
+    "year": 2017,
+    "decision_date": "2018-06-21",
+    "docket_num": "17-459",
+    "us_cite": null
+  },
+  {
+    "name": "SAS INSTITUTE INC. v. IANCU",
+    "year": 2017,
+    "decision_date": "2018-04-24",
+    "docket_num": "16-969",
+    "us_cite": null
+  },
+  {
+    "name": "SOUTH DAKOTA v. WAYFAIR",
+    "year": 2017,
+    "decision_date": "2018-06-21",
+    "docket_num": "17-494",
+    "us_cite": null
+  },
+  {
+    "name": "THARPE v. SELLERS, WARDEN",
+    "year": 2017,
+    "decision_date": "2018-01-08",
+    "docket_num": "17-6075",
+    "us_cite": null
+  },
+  {
+    "name": "TRUMP, PRESIDENT OF U.S. v. HAWAII",
+    "year": 2017,
+    "decision_date": "2018-06-26",
+    "docket_num": "17-965",
+    "us_cite": null
+  },
+  {
+    "name": "U.S. BANK NATIONAL ASSOCIATION v. VILLAGE AT LAKERIDGE",
+    "year": 2017,
+    "decision_date": "2018-03-05",
+    "docket_num": "15-1509",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. MICROSOFT CORP.",
+    "year": 2017,
+    "decision_date": "2018-04-17",
+    "docket_num": "17-2",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. SANCHEZ-GOMEZ",
+    "year": 2017,
+    "decision_date": "2018-05-14",
+    "docket_num": "17-312",
+    "us_cite": null
+  },
+  {
+    "name": "UPPER SKAGIT INDIAN TRIBE v. LUNDGREN",
+    "year": 2017,
+    "decision_date": "2018-05-21",
+    "docket_num": "17-387",
+    "us_cite": null
+  },
+  {
+    "name": "WESTERNGECO LLC v. ION GEOPHYSICAL CORP.",
+    "year": 2017,
+    "decision_date": "2018-06-22",
+    "docket_num": "16-1011",
+    "us_cite": null
+  },
+  {
+    "name": "WISCONSIN CENTRAL LTD. v. UNITED STATES",
+    "year": 2017,
+    "decision_date": "2018-06-21",
+    "docket_num": "17-530",
+    "us_cite": null
+  },
+  {
+    "name": "in re UNITED STATES",
+    "year": 2017,
+    "decision_date": "2017-12-20",
+    "docket_num": "17-801",
+    "us_cite": null
+  },
+  {
+    "name": "AIR AND LIQUID SYSTEMS CORP. v. DEVRIES",
+    "year": 2018,
+    "decision_date": "2019-03-19",
+    "docket_num": "17-1104",
+    "us_cite": null
+  },
+  {
+    "name": "AMERICAN LEGION v. AMERICAN HUMANIST ASSOCIATION",
+    "year": 2018,
+    "decision_date": "2019-06-20",
+    "docket_num": "17-1717",
+    "us_cite": null
+  },
+  {
+    "name": "AZAR v. ALLINA HEALTH SERVICES",
+    "year": 2018,
+    "decision_date": "2019-06-03",
+    "docket_num": "17-1484",
+    "us_cite": null
+  },
+  {
+    "name": "BNSF RAILWAY COMPANY v. LOOS",
+    "year": 2018,
+    "decision_date": "2019-03-04",
+    "docket_num": "17-1042",
+    "us_cite": null
+  },
+  {
+    "name": "BOX v. PLANNED PARENTHOOD OF IND. & KY.",
+    "year": 2018,
+    "decision_date": "2019-05-28",
+    "docket_num": "18-483",
+    "us_cite": null
+  },
+  {
+    "name": "COCHISE CONSULTANCY INC. v. U.S., EX REL. HUNT",
+    "year": 2018,
+    "decision_date": "2019-05-13",
+    "docket_num": "18-315",
+    "us_cite": null
+  },
+  {
+    "name": "DEPARTMENT OF COMMERCE v. NEW YORK",
+    "year": 2018,
+    "decision_date": "2019-06-27",
+    "docket_num": "18-966",
+    "us_cite": null
+  },
+  {
+    "name": "EMULEX CORP. v. VARJABEDIAN",
+    "year": 2018,
+    "decision_date": "2019-04-23",
+    "docket_num": "18-459",
+    "us_cite": null
+  },
+  {
+    "name": "FOOD MARKETING INSTITUTE v. ARGUS LEADER MEDIA",
+    "year": 2018,
+    "decision_date": "2019-06-24",
+    "docket_num": "18-481",
+    "us_cite": null
+  },
+  {
+    "name": "FORT BEND COUNTY, TEXAS v. DAVIS",
+    "year": 2018,
+    "decision_date": "2019-06-03",
+    "docket_num": "18-525",
+    "us_cite": null
+  },
+  {
+    "name": "FOURTH ESTATE PUBLIC BENEFIT CORP. v. WALL-STREET.COM",
+    "year": 2018,
+    "decision_date": "2019-03-04",
+    "docket_num": "17-571",
+    "us_cite": null
+  },
+  {
+    "name": "FRANCHISE TAX BOARD OF CALIFORNIA v. HYATT",
+    "year": 2018,
+    "decision_date": "2019-05-13",
+    "docket_num": "17-1299",
+    "us_cite": null
+  },
+  {
+    "name": "HELSINN HEALTHCARE S.A. v. TEVA PHARMACEUTICALS USA INC.",
+    "year": 2018,
+    "decision_date": "2019-01-22",
+    "docket_num": "17-1229",
+    "us_cite": null
+  },
+  {
+    "name": "HENRY SCHEIN INC. v. ARCHER AND WHITE SALES INC.",
+    "year": 2018,
+    "decision_date": "2019-01-08",
+    "docket_num": "17-1272",
+    "us_cite": null
+  },
+  {
+    "name": "HOME DEPOT U.S.A. INC. v. JACKSON",
+    "year": 2018,
+    "decision_date": "2019-05-28",
+    "docket_num": "17-1471",
+    "us_cite": null
+  },
+  {
+    "name": "JAM v. INT'L FINANCE CORP.",
+    "year": 2018,
+    "decision_date": "2019-02-27",
+    "docket_num": "17-1011",
+    "us_cite": null
+  },
+  {
+    "name": "LAMPS PLUS INC. v. VARELA",
+    "year": 2018,
+    "decision_date": "2019-04-24",
+    "docket_num": "17-988",
+    "us_cite": null
+  },
+  {
+    "name": "LORENZO v. SECURITIES AND EXCHANGE COMMISSION",
+    "year": 2018,
+    "decision_date": "2019-03-27",
+    "docket_num": "17-1077",
+    "us_cite": null
+  },
+  {
+    "name": "MANHATTAN COMMUNITY ACCESS CORP. v. HALLECK",
+    "year": 2018,
+    "decision_date": "2019-06-17",
+    "docket_num": "17-1702",
+    "us_cite": null
+  },
+  {
+    "name": "MERCK SHARP & DOHME CORP. v. ALBRECHT",
+    "year": 2018,
+    "decision_date": "2019-05-20",
+    "docket_num": "17-290",
+    "us_cite": null
+  },
+  {
+    "name": "MISSION PRODUCT HOLDINGS INC. v. TEMPNOLOGY, LLC",
+    "year": 2018,
+    "decision_date": "2019-05-20",
+    "docket_num": "17-1657",
+    "us_cite": null
+  },
+  {
+    "name": "MONT v. UNITED STATES",
+    "year": 2018,
+    "decision_date": "2019-06-03",
+    "docket_num": "17-8995",
+    "us_cite": null
+  },
+  {
+    "name": "MOUNT LEMMON FIRE DISTRICT v. GUIDO",
+    "year": 2018,
+    "decision_date": "2018-11-06",
+    "docket_num": "17-587",
+    "us_cite": null
+  },
+  {
+    "name": "NEW PRIME INC. v. OLIVEIRA",
+    "year": 2018,
+    "decision_date": "2019-01-15",
+    "docket_num": "17-340",
+    "us_cite": null
+  },
+  {
+    "name": "NORTH CAROLINA DEPARTMENT OF REVENUE v. THE KIMBERLEY RICE KAESTNER 1992 FAMILY TRUST",
+    "year": 2018,
+    "decision_date": "2019-06-21",
+    "docket_num": "18-457",
+    "us_cite": null
+  },
+  {
+    "name": "NUTRACEUTICAL CORP. v. LAMBERT",
+    "year": 2018,
+    "decision_date": "2019-02-26",
+    "docket_num": "17-1094",
+    "us_cite": null
+  },
+  {
+    "name": "OBDUSKEY v. MCCARTHY & HOLTHUS LLP",
+    "year": 2018,
+    "decision_date": "2019-03-20",
+    "docket_num": "17-1307",
+    "us_cite": null
+  },
+  {
+    "name": "PARKER DRILLING MANAGEMENT SERVICES, LTD. v. NEWTON",
+    "year": 2018,
+    "decision_date": "2019-06-10",
+    "docket_num": "18-389",
+    "us_cite": null
+  },
+  {
+    "name": "PDR NETWORK, LLC v. CARLTON & HARRIS CHIROPRACTIC INC.,",
+    "year": 2018,
+    "decision_date": "2019-06-20",
+    "docket_num": "17-1705",
+    "us_cite": null
+  },
+  {
+    "name": "REPUBLIC OF SUDAN v. HARRISON",
+    "year": 2018,
+    "decision_date": "2019-03-26",
+    "docket_num": "16-1094",
+    "us_cite": null
+  },
+  {
+    "name": "RETURN MAIL INC. v. U.S. POSTAL SERVICE",
+    "year": 2018,
+    "decision_date": "2019-06-10",
+    "docket_num": "17-1594",
+    "us_cite": null
+  },
+  {
+    "name": "RIMINI STREET INC. v. ORACLE USA INC.",
+    "year": 2018,
+    "decision_date": "2019-03-04",
+    "docket_num": "17-1625",
+    "us_cite": null
+  },
+  {
+    "name": "TENNESSEE WINE & SPIRITS RETAILERS ASSOCIATION v. THOMAS",
+    "year": 2018,
+    "decision_date": "2019-06-26",
+    "docket_num": "18-96",
+    "us_cite": null
+  },
+  {
+    "name": "THACKER v. TENNESSEE VALLEY AUTHORITY",
+    "year": 2018,
+    "decision_date": "2019-04-29",
+    "docket_num": "17-1201",
+    "us_cite": null
+  },
+  {
+    "name": "THE DUTRA GROUP v. BATTERTON",
+    "year": 2018,
+    "decision_date": "2019-06-24",
+    "docket_num": "18-266",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. DAVIS",
+    "year": 2018,
+    "decision_date": "2019-06-24",
+    "docket_num": "18-431",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. HAYMOND",
+    "year": 2018,
+    "decision_date": "2019-06-26",
+    "docket_num": "17-1672",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. STITT",
+    "year": 2018,
+    "decision_date": "2018-12-10",
+    "docket_num": "17-765",
+    "us_cite": null
+  },
+  {
+    "name": "VIRGINIA HOUSE OF DELEGATES v. BETHUNE-HILL",
+    "year": 2018,
+    "decision_date": "2019-06-17",
+    "docket_num": "18-281",
+    "us_cite": null
+  },
+  {
+    "name": "VIRGINIA URANIUM v. WARREN",
+    "year": 2018,
+    "decision_date": "2019-06-17",
+    "docket_num": "16-1275",
+    "us_cite": null
+  },
+  {
+    "name": "WASHINGTON STATE DEPARTMENT OF LICENSING v. COUGAR DEN INC.",
+    "year": 2018,
+    "decision_date": "2019-03-19",
+    "docket_num": "16-1498",
+    "us_cite": null
+  },
+  {
+    "name": "WEYERHAEUSER COMPANY v. U.S. FISH AND WILDLIFE SERVICE",
+    "year": 2018,
+    "decision_date": "2018-11-27",
+    "docket_num": "17-71",
+    "us_cite": null
+  },
+  {
+    "name": "ATLANTIC RICHFIELD CO. v. CHRISTIAN",
+    "year": 2019,
+    "decision_date": "2020-04-20",
+    "docket_num": "17-1498",
+    "us_cite": null
+  },
+  {
+    "name": "BABB v. WILKIE",
+    "year": 2019,
+    "decision_date": "2020-04-06",
+    "docket_num": "18-882",
+    "us_cite": null
+  },
+  {
+    "name": "BARR v. AMERICAN ASSOCIATION OF POLITICAL CONSULTANTS INC.",
+    "year": 2019,
+    "decision_date": "2020-07-06",
+    "docket_num": "19-631",
+    "us_cite": null
+  },
+  {
+    "name": "CITGO ASPHALT REFINING CO. v. FRESCATI SHIPPING CO., LTD.",
+    "year": 2019,
+    "decision_date": "2020-03-30",
+    "docket_num": "18-565",
+    "us_cite": null
+  },
+  {
+    "name": "COLORADO DEPT. OF STATE v. BACA",
+    "year": 2019,
+    "decision_date": "2020-07-06",
+    "docket_num": "19-518",
+    "us_cite": null
+  },
+  {
+    "name": "COMCAST CORP. v. NATIONAL ASSOCIATION OF AFRICAN AMERICAN-OWNED MEDIA",
+    "year": 2019,
+    "decision_date": "2020-03-23",
+    "docket_num": "18-1171",
+    "us_cite": null
+  },
+  {
+    "name": "COUNTY OF MAUI, HAWAII v. HAWAII WILDLIFE FUND",
+    "year": 2019,
+    "decision_date": "2020-04-23",
+    "docket_num": "18-260",
+    "us_cite": null
+  },
+  {
+    "name": "DEPARTMENT OF HOMELAND SECURITY v. REGENTS OF THE UNIVERSITY OF CALIFORNIA",
+    "year": 2019,
+    "decision_date": "2020-06-18",
+    "docket_num": "18-587",
+    "us_cite": null
+  },
+  {
+    "name": "DEPARTMENT OF HOMELAND SECURITY v. THURAISSIGIAM",
+    "year": 2019,
+    "decision_date": "2020-06-25",
+    "docket_num": "19-161",
+    "us_cite": null
+  },
+  {
+    "name": "ESPINOZA v. MONTANA DEPARTMENT OF REVENUE",
+    "year": 2019,
+    "decision_date": "2020-06-30",
+    "docket_num": "18-1195",
+    "us_cite": null
+  },
+  {
+    "name": "FINANCIAL OVERSIGHT AND MANAGEMENT BOARD FOR PUERTO RICO v. AURELIUS INVESTMENT, LLC",
+    "year": 2019,
+    "decision_date": "2020-06-01",
+    "docket_num": "18-1334",
+    "us_cite": null
+  },
+  {
+    "name": "GE ENERGY POWER CONVERSION FRANCE SAS v. OUTOKUMPU STAINLESS USA LLC",
+    "year": 2019,
+    "decision_date": "2020-06-01",
+    "docket_num": "18-1048",
+    "us_cite": null
+  },
+  {
+    "name": "INTEL CORP. INVESTMENT POLICY COMMITTEE v. SULYMA",
+    "year": 2019,
+    "decision_date": "2020-02-26",
+    "docket_num": "18-1116",
+    "us_cite": null
+  },
+  {
+    "name": "JUNE MEDICAL SERVICES LLC v. RUSSO",
+    "year": 2019,
+    "decision_date": "2020-06-29",
+    "docket_num": "18-1323",
+    "us_cite": null
+  },
+  {
+    "name": "LITTLE SISTERS OF THE POOR SAINTS PETER AND PAUL HOME v. PENNSYLVANIA",
+    "year": 2019,
+    "decision_date": "2020-07-08",
+    "docket_num": "19-431",
+    "us_cite": null
+  },
+  {
+    "name": "LIU v. SECURITIES AND EXCHANGE COMMISSION",
+    "year": 2019,
+    "decision_date": "2020-06-22",
+    "docket_num": "18-1501",
+    "us_cite": null
+  },
+  {
+    "name": "LUCKY BRAND DUNGAREES INC. v. MARCEL FASHION GROUP INC.",
+    "year": 2019,
+    "decision_date": "2020-05-14",
+    "docket_num": "18-1086",
+    "us_cite": null
+  },
+  {
+    "name": "MAINE COMMUNITY HEALTH OPTIONS v. UNITED STATES",
+    "year": 2019,
+    "decision_date": "2020-04-27",
+    "docket_num": "18-1023",
+    "us_cite": null
+  },
+  {
+    "name": "NEW YORK STATE RIFLE & PISTOL ASSOCIATION INC. v. CITY OF NEW YORK, NEW YORK",
+    "year": 2019,
+    "decision_date": "2020-04-27",
+    "docket_num": "18-280",
+    "us_cite": null
+  },
+  {
+    "name": "OUR LADY OF GUADALUPE SCHOOL v. MORRISSEY-BERRU",
+    "year": 2019,
+    "decision_date": "2020-07-08",
+    "docket_num": "19-267",
+    "us_cite": null
+  },
+  {
+    "name": "RETIREMENT PLANS COMMITTEE OF IBM v. JANDER",
+    "year": 2019,
+    "decision_date": "2020-01-14",
+    "docket_num": "18-1165",
+    "us_cite": null
+  },
+  {
+    "name": "RITZEN GROUP INC. v. JACKSON MASONRY, LLC",
+    "year": 2019,
+    "decision_date": "2020-01-14",
+    "docket_num": "18-938",
+    "us_cite": null
+  },
+  {
+    "name": "ROMAG FASTENERS INC. v. FOSSIL INC.",
+    "year": 2019,
+    "decision_date": "2020-04-23",
+    "docket_num": "18-1233",
+    "us_cite": null
+  },
+  {
+    "name": "ROMAN CATHOLIC ARCHDIOCESE OF SAN JUAN v. FELICIANO",
+    "year": 2019,
+    "decision_date": "2020-02-24",
+    "docket_num": "18-921",
+    "us_cite": null
+  },
+  {
+    "name": "SEILA LAW LLC v. CONSUMER FINANCIAL PROTECTION BUREAU",
+    "year": 2019,
+    "decision_date": "2020-06-29",
+    "docket_num": "19-7",
+    "us_cite": null
+  },
+  {
+    "name": "THRYV v. CLICK-TO-CALL TECHNOLOGIES, LP",
+    "year": 2019,
+    "decision_date": "2020-04-20",
+    "docket_num": "18-916",
+    "us_cite": null
+  },
+  {
+    "name": "U.S. AGENCY FOR INT'L DEVELOPMENT v. ALLIANCE FOR OPEN SOCIETY INT'L",
+    "year": 2019,
+    "decision_date": "2020-06-29",
+    "docket_num": "19-177",
+    "us_cite": null
+  },
+  {
+    "name": "U.S. FOREST SERVICE v. COWPASTURE RIVER PRESERVATION ASSOCIATION",
+    "year": 2019,
+    "decision_date": "2020-06-15",
+    "docket_num": "18-1584",
+    "us_cite": null
+  },
+  {
+    "name": "U.S. PATENT AND TRADEMARK OFFICE v. BOOKING.COM B.V.",
+    "year": 2019,
+    "decision_date": "2020-06-30",
+    "docket_num": "19-46",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. SINENENG-SMITH",
+    "year": 2019,
+    "decision_date": "2020-05-07",
+    "docket_num": "19-67",
+    "us_cite": null
+  },
+  {
+    "name": "AMERICANS FOR PROSPERITY FOUNDATION v. BONTA",
+    "year": 2020,
+    "decision_date": "2021-07-01",
+    "docket_num": "19-251",
+    "us_cite": null
+  },
+  {
+    "name": "AMG CAPITAL MANAGEMENT, LLC v. FEDERAL TRADE COMMISSION",
+    "year": 2020,
+    "decision_date": "2021-04-22",
+    "docket_num": "19-508",
+    "us_cite": null
+  },
+  {
+    "name": "BP P.L.C. v. MAYOR AND CITY COUNCIL OF BALTIMORE",
+    "year": 2020,
+    "decision_date": "2021-05-17",
+    "docket_num": "19-1189",
+    "us_cite": null
+  },
+  {
+    "name": "CARR v. SAUL, COMMISSIONER OF SOCIAL SECURITY",
+    "year": 2020,
+    "decision_date": "2021-04-22",
+    "docket_num": "19-1442",
+    "us_cite": null
+  },
+  {
+    "name": "CEDAR POINT NURSERY v. HASSID",
+    "year": 2020,
+    "decision_date": "2021-06-23",
+    "docket_num": "20-107",
+    "us_cite": null
+  },
+  {
+    "name": "CIC SERVICES, LLC v. INTERNAL REVENUE SERVICE",
+    "year": 2020,
+    "decision_date": "2021-05-17",
+    "docket_num": "19-930",
+    "us_cite": null
+  },
+  {
+    "name": "CITY OF CHICAGO, ILLINOIS v. FULTON",
+    "year": 2020,
+    "decision_date": "2021-01-14",
+    "docket_num": "19-357",
+    "us_cite": null
+  },
+  {
+    "name": "CITY OF SAN ANTONIO, TEXAS v. HOTELS.COM, L.P.",
+    "year": 2020,
+    "decision_date": "2021-05-27",
+    "docket_num": "20-334",
+    "us_cite": null
+  },
+  {
+    "name": "DUNN v. REEVES",
+    "year": 2020,
+    "decision_date": "2021-07-02",
+    "docket_num": "20-1084",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL COMMUNICATIONS COMMISSION v. PROMETHEUS RADIO PROJECT",
+    "year": 2020,
+    "decision_date": "2021-04-01",
+    "docket_num": "19-1231",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL REPUBLIC OF GERMANY v. PHILIPP",
+    "year": 2020,
+    "decision_date": "2021-02-03",
+    "docket_num": "19-351",
+    "us_cite": null
+  },
+  {
+    "name": "FORD MOTOR COMPANY v. MONTANA EIGHTH JUDICIAL DISTRICT COURT",
+    "year": 2020,
+    "decision_date": "2021-03-25",
+    "docket_num": "19-368",
+    "us_cite": null
+  },
+  {
+    "name": "GOLDMAN SACHS GROUP INC. v. ARKANSAS TEACHER RETIREMENT SYSTEM",
+    "year": 2020,
+    "decision_date": "2021-06-21",
+    "docket_num": "20-222",
+    "us_cite": null
+  },
+  {
+    "name": "GOOGLE LLC v. ORACLE AMERICA INC.",
+    "year": 2020,
+    "decision_date": "2021-04-05",
+    "docket_num": "18-956",
+    "us_cite": null
+  },
+  {
+    "name": "GUAM v. UNITED STATES",
+    "year": 2020,
+    "decision_date": "2021-05-24",
+    "docket_num": "20-382",
+    "us_cite": null
+  },
+  {
+    "name": "HOLLYFRONTIER CHEYENNE REFINING, LLC v. RENEWABLE FUELS ASSOCIATION",
+    "year": 2020,
+    "decision_date": "2021-06-25",
+    "docket_num": "20-472",
+    "us_cite": null
+  },
+  {
+    "name": "MAHANOY AREA SCHOOL DISTRICT v. B.L.",
+    "year": 2020,
+    "decision_date": "2021-06-23",
+    "docket_num": "20-255",
+    "us_cite": null
+  },
+  {
+    "name": "MAYS, WARDEN v. HINES",
+    "year": 2020,
+    "decision_date": "2021-03-29",
+    "docket_num": "20-507",
+    "us_cite": null
+  },
+  {
+    "name": "MINERVA SURGICAL INC. v. HOLOGIC INC.",
+    "year": 2020,
+    "decision_date": "2021-06-29",
+    "docket_num": "20-440",
+    "us_cite": null
+  },
+  {
+    "name": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION v. ALSTON",
+    "year": 2020,
+    "decision_date": "2021-06-21",
+    "docket_num": "20-512",
+    "us_cite": null
+  },
+  {
+    "name": "NESTLE USA v. DOE I",
+    "year": 2020,
+    "decision_date": "2021-06-17",
+    "docket_num": "19-416",
+    "us_cite": null
+  },
+  {
+    "name": "PENNEAST PIPELINE CO. v. NEW JERSEY",
+    "year": 2020,
+    "decision_date": "2021-06-29",
+    "docket_num": "19-1039",
+    "us_cite": null
+  },
+  {
+    "name": "REPUBLIC OF HUNGARY v. SIMON",
+    "year": 2020,
+    "decision_date": "2021-02-03",
+    "docket_num": "18-1447",
+    "us_cite": null
+  },
+  {
+    "name": "RUTLEDGE v. PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
+    "year": 2020,
+    "decision_date": "2020-12-10",
+    "docket_num": "18-540",
+    "us_cite": null
+  },
+  {
+    "name": "TRANSUNION LLC v. RAMIREZ",
+    "year": 2020,
+    "decision_date": "2021-06-25",
+    "docket_num": "20-297",
+    "us_cite": null
+  },
+  {
+    "name": "U.S. FISH AND WILDLIFE SERVICE v. SIERRA CLUB",
+    "year": 2020,
+    "decision_date": "2021-03-04",
+    "docket_num": "19-547",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. ARTHREX INC.",
+    "year": 2020,
+    "decision_date": "2021-06-21",
+    "docket_num": "19-1434",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. COOLEY",
+    "year": 2020,
+    "decision_date": "2021-06-01",
+    "docket_num": "19-1414",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. PALOMAR-SANTIAGO",
+    "year": 2020,
+    "decision_date": "2021-05-24",
+    "docket_num": "20-437",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES. v. BRIGGS",
+    "year": 2020,
+    "decision_date": "2020-12-10",
+    "docket_num": "19-108",
+    "us_cite": null
+  },
+  {
+    "name": "VAN BUREN v. UNITED STATES",
+    "year": 2020,
+    "decision_date": "2021-06-03",
+    "docket_num": "19-783",
+    "us_cite": null
+  },
+  {
+    "name": "AMERICAN HOSPITAL ASSOCIATION v. BECERRA",
+    "year": 2021,
+    "decision_date": "2022-06-15",
+    "docket_num": "20-1114",
+    "us_cite": null
+  },
+  {
+    "name": "BOECHLER, P.C. v. COMMISSIONER OF INTERNAL REVENUE",
+    "year": 2021,
+    "decision_date": "2022-04-21",
+    "docket_num": "20-1472",
+    "us_cite": null
+  },
+  {
+    "name": "CITY OF AUSTIN, TEXAS v. REAGAN NATIONAL ADVERTISING OF TEXAS INC",
+    "year": 2021,
+    "decision_date": "2022-04-21",
+    "docket_num": "20-1029",
+    "us_cite": null
+  },
+  {
+    "name": "CITY OF TAHLEQUAH v. BOND",
+    "year": 2021,
+    "decision_date": "2021-10-18",
+    "docket_num": "20-1668",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL BUREAU OF INVESTIGATION v. FAZAGA",
+    "year": 2021,
+    "decision_date": "2022-03-04",
+    "docket_num": "20-828",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL ELECTION COMMISSION v. TED CRUZ FOR SENATE",
+    "year": 2021,
+    "decision_date": "2022-05-16",
+    "docket_num": "21-12",
+    "us_cite": null
+  },
+  {
+    "name": "HOUSTON COMMUNITY COLLEGE SYSTEM v. WILSON",
+    "year": 2021,
+    "decision_date": "2022-03-24",
+    "docket_num": "20-804",
+    "us_cite": null
+  },
+  {
+    "name": "KEMP v. UNITED STATES",
+    "year": 2021,
+    "decision_date": "2022-06-13",
+    "docket_num": "21-5726",
+    "us_cite": null
+  },
+  {
+    "name": "LEDURE v. UNION PACIFIC RAILROAD COMPANY",
+    "year": 2021,
+    "decision_date": "2022-04-28",
+    "docket_num": "20-807",
+    "us_cite": null
+  },
+  {
+    "name": "MARIETTA MEMORIAL HOSPITAL EMPLOYEE HEALTH BENEFIT PLAN v. DAVITA",
+    "year": 2021,
+    "decision_date": "2022-06-21",
+    "docket_num": "20-1641",
+    "us_cite": null
+  },
+  {
+    "name": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS v. DEPARTMENT OF LABOR, OCCUPATIONAL SAFETY AND HEALTH ADMINISTRATION",
+    "year": 2021,
+    "decision_date": "2022-01-13",
+    "docket_num": "21A244",
+    "us_cite": null
+  },
+  {
+    "name": "NEW YORK STATE RIFLE & PISTOL ASSOCIATION INC. v. BRUEN",
+    "year": 2021,
+    "decision_date": "2022-06-23",
+    "docket_num": "20-843",
+    "us_cite": null
+  },
+  {
+    "name": "RUAN v. UNITED STATES",
+    "year": 2021,
+    "decision_date": "2022-06-27",
+    "docket_num": "20-1410",
+    "us_cite": null
+  },
+  {
+    "name": "SHURTLEFF v. CITY OF BOSTON",
+    "year": 2021,
+    "decision_date": "2022-05-02",
+    "docket_num": "20-1800",
+    "us_cite": null
+  },
+  {
+    "name": "SOUTHWEST AIRLINES CO. v. SAXON",
+    "year": 2021,
+    "decision_date": "2022-06-06",
+    "docket_num": "21-309",
+    "us_cite": null
+  },
+  {
+    "name": "UNICOLORS, INC v. H&M HENNES & MAURITZ, LP",
+    "year": 2021,
+    "decision_date": "2022-02-24",
+    "docket_num": "20-915",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. TAYLOR",
+    "year": 2021,
+    "decision_date": "2022-06-21",
+    "docket_num": "20-1459",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. TSARNAEV",
+    "year": 2021,
+    "decision_date": "2022-03-04",
+    "docket_num": "20-443",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. VAELLO MADERO",
+    "year": 2021,
+    "decision_date": "2022-04-21",
+    "docket_num": "20-303",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. WASHINGTON",
+    "year": 2021,
+    "decision_date": "2022-06-21",
+    "docket_num": "21-404",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. ZUBAYDAH",
+    "year": 2021,
+    "decision_date": "2022-03-03",
+    "docket_num": "20-827",
+    "us_cite": null
+  },
+  {
+    "name": "VEGA v. TEKOH",
+    "year": 2021,
+    "decision_date": "2022-06-23",
+    "docket_num": "21-499",
+    "us_cite": null
+  },
+  {
+    "name": "VIKING RIVER CRUISES v. MORIANA",
+    "year": 2021,
+    "decision_date": "2022-06-15",
+    "docket_num": "20-1573",
+    "us_cite": null
+  },
+  {
+    "name": "WEST VIRGINIA v. ENVIRONMENTAL PROTECTION AGENCY",
+    "year": 2021,
+    "decision_date": "2022-06-30",
+    "docket_num": "20-1530",
+    "us_cite": null
+  },
+  {
+    "name": "WHOLE WOMAN'S HEALTH v. JACKSON",
+    "year": 2021,
+    "decision_date": "2021-12-10",
+    "docket_num": "21-463",
+    "us_cite": null
+  },
+  {
+    "name": "YSLETA DEL SUR PUEBLO v. TEXAS",
+    "year": 2021,
+    "decision_date": "2022-06-15",
+    "docket_num": "20-493",
+    "us_cite": null
+  },
+  {
+    "name": "ZF AUTOMOTIVE US v. LUXSHARE, LTD.",
+    "year": 2021,
+    "decision_date": "2022-06-13",
+    "docket_num": "21-401",
+    "us_cite": null
+  },
+  {
+    "name": "303 CREATIVE LLC v. ELENIS",
+    "year": 2022,
+    "decision_date": "2023-06-30",
+    "docket_num": "21-476",
+    "us_cite": "600 U.S. 570"
+  },
+  {
+    "name": "ABITRON AUSTRIA GMBH v. HETRONIC INT'L",
+    "year": 2022,
+    "decision_date": "2023-06-29",
+    "docket_num": "21-1043",
+    "us_cite": "600 U.S. 412"
+  },
+  {
+    "name": "AMGEN INC. v. SANOFI",
+    "year": 2022,
+    "decision_date": "2023-05-18",
+    "docket_num": "21-757",
+    "us_cite": "598 U.S. 594"
+  },
+  {
+    "name": "ANDY WARHOL FOUNDATION FOR THE VISUAL ARTS v. GOLDSMITH",
+    "year": 2022,
+    "decision_date": "2023-05-18",
+    "docket_num": "21-869",
+    "us_cite": "598 U.S. 508"
+  },
+  {
+    "name": "AXON ENTERPRISE v. FEDERAL TRADE COMMISSION",
+    "year": 2022,
+    "decision_date": "2023-04-14",
+    "docket_num": "21-86",
+    "us_cite": "598 U.S. 175"
+  },
+  {
+    "name": "CRUZ v. ARIZONA",
+    "year": 2022,
+    "decision_date": "2023-02-22",
+    "docket_num": "21-846",
+    "us_cite": "598 U.S. 17"
+  },
+  {
+    "name": "DEPARTMENT OF EDUCATION v. BROWN",
+    "year": 2022,
+    "decision_date": "2023-06-30",
+    "docket_num": "22-535",
+    "us_cite": "600 U.S. 551"
+  },
+  {
+    "name": "FINANCIAL OVERSIGHT AND MANAGEMENT BD FOR PUERTO RICO v. CENTRO DE PERIODISMO INVESTIGATIVO",
+    "year": 2022,
+    "decision_date": "2023-05-11",
+    "docket_num": "22-96",
+    "us_cite": "598 U.S. 339"
+  },
+  {
+    "name": "GLACIER NORTHWEST v. INT'L BROTHERHOOD OF TEAMSTERS",
+    "year": 2022,
+    "decision_date": "2023-06-01",
+    "docket_num": "21-1449",
+    "us_cite": "598 U.S. 771"
+  },
+  {
+    "name": "HEALTH AND HOSPITAL CORPORATION OF MARION COUNTY, INDIANA v. TALEVSKI",
+    "year": 2022,
+    "decision_date": "2023-06-08",
+    "docket_num": "21-806",
+    "us_cite": "599 U.S. 166"
+  },
+  {
+    "name": "HELIX ENERGY SOLUTIONS GROUP v. HEWITT",
+    "year": 2022,
+    "decision_date": "2023-02-22",
+    "docket_num": "21-984",
+    "us_cite": "598 U.S. 39"
+  },
+  {
+    "name": "JACK DANIELS PROPERTIES v. VIP PRODUCTS LLC",
+    "year": 2022,
+    "decision_date": "2023-06-08",
+    "docket_num": "22-148",
+    "us_cite": "599 U.S. 140"
+  },
+  {
+    "name": "LAC DU FLAMBEAU BAND OF LAKE SUPERIOR CHIPPEWA INDIANS v. COUGHLIN",
+    "year": 2022,
+    "decision_date": "2023-06-15",
+    "docket_num": "22-227",
+    "us_cite": "599 U.S. 382"
+  },
+  {
+    "name": "LORA v. UNITED STATES",
+    "year": 2022,
+    "decision_date": "2023-06-16",
+    "docket_num": "22-49",
+    "us_cite": "599 U.S. 453"
+  },
+  {
+    "name": "MOAC MALL HOLDINGS LLC v. TRANSFORM HOLDCO LLC",
+    "year": 2022,
+    "decision_date": "2023-04-19",
+    "docket_num": "21-1270",
+    "us_cite": "598 U.S. 288"
+  },
+  {
+    "name": "NATIONAL PORK PRODUCERS COUNCIL v. ROSS",
+    "year": 2022,
+    "decision_date": "2023-05-11",
+    "docket_num": "21-468",
+    "us_cite": "598 U.S. 356"
+  },
+  {
+    "name": "NEW YORK v. NEW JERSEY",
+    "year": 2022,
+    "decision_date": "2023-04-18",
+    "docket_num": "22O156",
+    "us_cite": "598 U.S. 218"
+  },
+  {
+    "name": "OHIO ADJUTANT GENERAL\u2019S DEPARTMENT v. FEDERAL LABOR RELATIONS AUTHORITY",
+    "year": 2022,
+    "decision_date": "2023-05-18",
+    "docket_num": "21-1454",
+    "us_cite": "598 U.S. 449"
+  },
+  {
+    "name": "REED v. GOERTZ",
+    "year": 2022,
+    "decision_date": "2023-04-19",
+    "docket_num": "21-442",
+    "us_cite": "598 U.S. 230"
+  },
+  {
+    "name": "SLACK TECHNOLOGIES v. PIRANI",
+    "year": 2022,
+    "decision_date": "2023-06-01",
+    "docket_num": "22-200",
+    "us_cite": "598 U.S. 759"
+  },
+  {
+    "name": "STUDENTS FOR FAIR ADMISSIONS INC. v. PRESIDENT & FELLOWS OF HARVARD COLLEGE",
+    "year": 2022,
+    "decision_date": "2023-06-29",
+    "docket_num": "20-1199",
+    "us_cite": "600 U.S. 181"
+  },
+  {
+    "name": "TURKIYE HALK BANKASI A.S. v. UNITED STATES",
+    "year": 2022,
+    "decision_date": "2023-04-19",
+    "docket_num": "21-1450",
+    "us_cite": "598 U.S. 264"
+  },
+  {
+    "name": "U.S., EX REL. POLANSKY v. EXECUTIVE HEALTH RESOURCES",
+    "year": 2022,
+    "decision_date": "2023-06-16",
+    "docket_num": "21-1052",
+    "us_cite": "599 U.S. 419"
+  },
+  {
+    "name": "UNITED STATES EX REL. SCHUTTE v. SUPERVALU INC.",
+    "year": 2022,
+    "decision_date": "2023-06-01",
+    "docket_num": "21-1326",
+    "us_cite": "598 U.S. 739"
+  },
+  {
+    "name": "UNITED STATES v. HANSEN",
+    "year": 2022,
+    "decision_date": "2023-06-23",
+    "docket_num": "22-179",
+    "us_cite": "599 U.S. 762"
+  },
+  {
+    "name": "in re GRAND JURY",
+    "year": 2022,
+    "decision_date": "2023-01-23",
+    "docket_num": "21-1397",
+    "us_cite": "598 U.S. 15"
+  },
+  {
+    "name": "ACHESON HOTELS, LLC v. LAUFER",
+    "year": 2023,
+    "decision_date": "2023-12-05",
+    "docket_num": "22-429",
+    "us_cite": "601 U.S. 1"
+  },
+  {
+    "name": "CITY OF GRANTS PASS, OREGON v. JOHNSON",
+    "year": 2023,
+    "decision_date": "2024-06-28",
+    "docket_num": "23-175",
+    "us_cite": null
+  },
+  {
+    "name": "CONSUMER FINANCIAL PROTECTION BUREAU v. COMMUNITY FINANCIAL SERVICES ASSOCIATION OF AMERICA, LIMITED",
+    "year": 2023,
+    "decision_date": "2024-05-16",
+    "docket_num": "22-448",
+    "us_cite": "601 U.S. 416"
+  },
+  {
+    "name": "CORNER POST v. BOARD OF GOVERNORS OF THE FEDERAL RESERVE SYSTEM",
+    "year": 2023,
+    "decision_date": "2024-07-01",
+    "docket_num": "22-1008",
+    "us_cite": null
+  },
+  {
+    "name": "DEPARTMENT OF AGRICULTURE RURAL DEVELOPMENT RURAL HOUSING SERVICE v. KIRTZ",
+    "year": 2023,
+    "decision_date": "2024-02-08",
+    "docket_num": "22-846",
+    "us_cite": "601 U.S. 42"
+  },
+  {
+    "name": "DEPARTMENT OF STATE v. MU\u00f1OZ",
+    "year": 2023,
+    "decision_date": "2024-06-21",
+    "docket_num": "23-334",
+    "us_cite": null
+  },
+  {
+    "name": "DIAZ v. UNITED STATES",
+    "year": 2023,
+    "decision_date": "2024-06-20",
+    "docket_num": "23-14",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL BUREAU OF INVESTIGATION v. FIKRE",
+    "year": 2023,
+    "decision_date": "2024-03-19",
+    "docket_num": "22-1178",
+    "us_cite": "601 U.S. 234"
+  },
+  {
+    "name": "FOOD AND DRUG ADMINISTRATION v. ALLIANCE FOR HIPPOCRATIC MEDICINE",
+    "year": 2023,
+    "decision_date": "2024-06-13",
+    "docket_num": "23-235",
+    "us_cite": "602 U.S. 367"
+  },
+  {
+    "name": "GREAT LAKES INSURANCE SE v. RAIDERS RETREAT REALTY CO., LLC",
+    "year": 2023,
+    "decision_date": "2024-02-21",
+    "docket_num": "22-500",
+    "us_cite": "601 U.S. 65"
+  },
+  {
+    "name": "LOPER BRIGHT ENTERPRISES v. RAIMONDO",
+    "year": 2023,
+    "decision_date": "2024-06-28",
+    "docket_num": "22-451",
+    "us_cite": null
+  },
+  {
+    "name": "MACQUARIE INFRASTRUCTURE CORP. v. MOAB PARTNERS, L.P.",
+    "year": 2023,
+    "decision_date": "2024-04-12",
+    "docket_num": "22-1165",
+    "us_cite": "601 U.S. 257"
+  },
+  {
+    "name": "NATIONAL RIFLE ASSOCIATION OF AMERICA v. VULLO",
+    "year": 2023,
+    "decision_date": "2024-05-30",
+    "docket_num": "22-842",
+    "us_cite": "602 U.S. 175"
+  },
+  {
+    "name": "O'CONNOR-RATCLIFF v. GARNIER",
+    "year": 2023,
+    "decision_date": "2024-03-15",
+    "docket_num": "22-324",
+    "us_cite": "601 U.S. 205"
+  },
+  {
+    "name": "OFFICE OF THE U.S. TRUSTEE v. JOHN Q. HAMMONS FALL 2006, LLC",
+    "year": 2023,
+    "decision_date": "2024-06-14",
+    "docket_num": "22-1238",
+    "us_cite": null
+  },
+  {
+    "name": "OHIO v. ENVIRONMENTAL PROTECTION AGENCY",
+    "year": 2023,
+    "decision_date": "2024-06-27",
+    "docket_num": "23A349",
+    "us_cite": null
+  },
+  {
+    "name": "SECURITIES AND EXCHANGE COMMISSION v. JARKESY",
+    "year": 2023,
+    "decision_date": "2024-06-27",
+    "docket_num": "22-859",
+    "us_cite": null
+  },
+  {
+    "name": "STARBUCKS CORP. v. MCKINNEY",
+    "year": 2023,
+    "decision_date": "2024-06-13",
+    "docket_num": "23-367",
+    "us_cite": null
+  },
+  {
+    "name": "TRUCK INSURANCE EXCHANGE v. KAISER GYPSUM COMPANY",
+    "year": 2023,
+    "decision_date": "2024-06-06",
+    "docket_num": "22-1079",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. RAHIMI",
+    "year": 2023,
+    "decision_date": "2024-06-21",
+    "docket_num": "22-915",
+    "us_cite": null
+  },
+  {
+    "name": "WARNER CHAPPELL MUSIC v. NEAL",
+    "year": 2023,
+    "decision_date": "2024-05-09",
+    "docket_num": "22-1078",
+    "us_cite": "601 U.S. 366"
+  },
+  {
+    "name": "A.J.T. v. OSSEO AREA SCHOOLS, INDEPENDENT SCHOOL DISTRICT NO. 279",
+    "year": 2024,
+    "decision_date": "2025-06-12",
+    "docket_num": "24-249",
+    "us_cite": null
+  },
+  {
+    "name": "ADVOCATE CHRIST MEDICAL CENTER v. KENNEDY",
+    "year": 2024,
+    "decision_date": "2025-04-29",
+    "docket_num": "23-715",
+    "us_cite": null
+  },
+  {
+    "name": "AMES v. OHIO DEPARTMENT OF YOUTH SERVICES",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "23-1039",
+    "us_cite": null
+  },
+  {
+    "name": "ANDREW v. WHITE",
+    "year": 2024,
+    "decision_date": "2025-01-21",
+    "docket_num": "23-6573",
+    "us_cite": null
+  },
+  {
+    "name": "BARNES v. FELIX",
+    "year": 2024,
+    "decision_date": "2025-05-15",
+    "docket_num": "23-1239",
+    "us_cite": null
+  },
+  {
+    "name": "BLOM BANK SAL v. HONICKMAN",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "23-1259",
+    "us_cite": null
+  },
+  {
+    "name": "BONDI v. VANDERSTOK",
+    "year": 2024,
+    "decision_date": "2025-03-26",
+    "docket_num": "23-852",
+    "us_cite": null
+  },
+  {
+    "name": "BUFKIN v. COLLINS",
+    "year": 2024,
+    "decision_date": "2025-03-05",
+    "docket_num": "23-713",
+    "us_cite": null
+  },
+  {
+    "name": "CATHOLIC CHARITIES BUREAU v. WISCONSIN LABOR & INDUSTRY REVIEW COMMISSION",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "24-154",
+    "us_cite": "605 U.S. 238"
+  },
+  {
+    "name": "CC/DEVAS (MAURITIUS) LIMITED v. ANTRIX CORP. LTD.",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "23-1201",
+    "us_cite": null
+  },
+  {
+    "name": "CITY AND COUNTY OF SAN FRANCISCO v. ENVIRONMENTAL PROTECTION AGENCY",
+    "year": 2024,
+    "decision_date": "2025-03-04",
+    "docket_num": "23-753",
+    "us_cite": null
+  },
+  {
+    "name": "COMMISSIONER OF INTERNAL REVENUE v. ZUCH",
+    "year": 2024,
+    "decision_date": "2025-06-12",
+    "docket_num": "24-416",
+    "us_cite": null
+  },
+  {
+    "name": "CUNNINGHAM v. CORNELL UNIVERSITY",
+    "year": 2024,
+    "decision_date": "2025-04-17",
+    "docket_num": "23-1007",
+    "us_cite": null
+  },
+  {
+    "name": "DELLIGATTI v. UNITED STATES",
+    "year": 2024,
+    "decision_date": "2025-03-21",
+    "docket_num": "23-825",
+    "us_cite": null
+  },
+  {
+    "name": "DEWBERRY GROUP v. DEWBERRY ENGINEERS",
+    "year": 2024,
+    "decision_date": "2025-02-26",
+    "docket_num": "23-900",
+    "us_cite": null
+  },
+  {
+    "name": "DIAMOND ALTERNATIVE ENERGY LLC v. ENVIRONMENTAL PROTECTION AGENCY",
+    "year": 2024,
+    "decision_date": "2025-06-20",
+    "docket_num": "24-7",
+    "us_cite": null
+  },
+  {
+    "name": "E.M.D. SALES v. CARRERA",
+    "year": 2024,
+    "decision_date": "2025-01-15",
+    "docket_num": "23-217",
+    "us_cite": "604 U.S. 45"
+  },
+  {
+    "name": "ENVIRONMENTAL PROTECTION AGENCY v. CALUMET SHREVEPORT REFINING, LLC",
+    "year": 2024,
+    "decision_date": "2025-06-18",
+    "docket_num": "23-1229",
+    "us_cite": null
+  },
+  {
+    "name": "ESTERAS v. UNITED STATES",
+    "year": 2024,
+    "decision_date": "2025-06-20",
+    "docket_num": "23-7483",
+    "us_cite": null
+  },
+  {
+    "name": "FDA v. WAGES AND WHITE LION INVESTMENTS, LLC",
+    "year": 2024,
+    "decision_date": "2025-04-02",
+    "docket_num": "23-1038",
+    "us_cite": null
+  },
+  {
+    "name": "FEDERAL COMMUNICATIONS COMMISSION v. CONSUMERS' RESEARCH",
+    "year": 2024,
+    "decision_date": "2025-06-27",
+    "docket_num": "24-354",
+    "us_cite": null
+  },
+  {
+    "name": "FELICIANO v. DEPARTMENT OF TRANSPORTATION",
+    "year": 2024,
+    "decision_date": "2025-04-30",
+    "docket_num": "23-861",
+    "us_cite": null
+  },
+  {
+    "name": "FOOD AND DRUG ADMINISTRATION v. R.J. REYNOLDS VAPOR CO.",
+    "year": 2024,
+    "decision_date": "2025-06-20",
+    "docket_num": "23-1187",
+    "us_cite": null
+  },
+  {
+    "name": "FREE SPEECH COALITION v. PAXTON",
+    "year": 2024,
+    "decision_date": "2025-06-27",
+    "docket_num": "23-1122",
+    "us_cite": null
+  },
+  {
+    "name": "FULD v. PALESTINE LIBERATION ORGANIZATION",
+    "year": 2024,
+    "decision_date": "2025-06-20",
+    "docket_num": "24-20",
+    "us_cite": null
+  },
+  {
+    "name": "GOLDEY v. FIELDS",
+    "year": 2024,
+    "decision_date": "2025-06-30",
+    "docket_num": "24-809",
+    "us_cite": "606 U.S. 942"
+  },
+  {
+    "name": "GUTIERREZ v. SAENZ",
+    "year": 2024,
+    "decision_date": "2025-06-26",
+    "docket_num": "23-7809",
+    "us_cite": null
+  },
+  {
+    "name": "HAMM v. SMITH",
+    "year": 2024,
+    "decision_date": "2024-11-04",
+    "docket_num": "23-167",
+    "us_cite": "604 U.S. 1"
+  },
+  {
+    "name": "KOUSISIS v. UNITED STATES",
+    "year": 2024,
+    "decision_date": "2025-05-22",
+    "docket_num": "23-909",
+    "us_cite": null
+  },
+  {
+    "name": "LABORATORY CORPORATION OF AMERICA HOLDINGS v. DAVIS",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "24-304",
+    "us_cite": null
+  },
+  {
+    "name": "LACKEY v. STINNIE",
+    "year": 2024,
+    "decision_date": "2025-02-25",
+    "docket_num": "23-621",
+    "us_cite": null
+  },
+  {
+    "name": "MAHMOUD v. TAYLOR",
+    "year": 2024,
+    "decision_date": "2025-06-27",
+    "docket_num": "24-297",
+    "us_cite": null
+  },
+  {
+    "name": "MCLAUGHLIN CHIROPRACTIC ASSOCIATES v. MCKESSON CORPORATION",
+    "year": 2024,
+    "decision_date": "2025-06-20",
+    "docket_num": "23-1226",
+    "us_cite": null
+  },
+  {
+    "name": "MEDICAL MARIJUANA, INC. v. HORN",
+    "year": 2024,
+    "decision_date": "2025-04-02",
+    "docket_num": "23-365",
+    "us_cite": null
+  },
+  {
+    "name": "MEDINA v. PLANNED PARENTHOOD SOUTH ATLANTIC",
+    "year": 2024,
+    "decision_date": "2025-06-26",
+    "docket_num": "23-1275",
+    "us_cite": null
+  },
+  {
+    "name": "NUCLEAR REGULATORY COMMISSION v. TEXAS",
+    "year": 2024,
+    "decision_date": "2025-06-18",
+    "docket_num": "23-1300",
+    "us_cite": null
+  },
+  {
+    "name": "NVIDIA CORP. v. E. OHMAN J:OR FONDER AB",
+    "year": 2024,
+    "decision_date": "2024-12-11",
+    "docket_num": "23-970",
+    "us_cite": "604 U.S. 20"
+  },
+  {
+    "name": "OKLAHOMA STATEWIDE CHARTER SCHOOL BOARD v. DRUMMOND",
+    "year": 2024,
+    "decision_date": "2025-05-22",
+    "docket_num": "24-394",
+    "us_cite": "605 U.S. 165"
+  },
+  {
+    "name": "PARRISH v. UNITED STATES",
+    "year": 2024,
+    "decision_date": "2025-06-12",
+    "docket_num": "24-275",
+    "us_cite": null
+  },
+  {
+    "name": "PERTTU v. RICHARDS",
+    "year": 2024,
+    "decision_date": "2025-06-18",
+    "docket_num": "23-1324",
+    "us_cite": null
+  },
+  {
+    "name": "RILEY v. BONDI",
+    "year": 2024,
+    "decision_date": "2025-06-26",
+    "docket_num": "23-1270",
+    "us_cite": null
+  },
+  {
+    "name": "RIVERS v. GUERRERO",
+    "year": 2024,
+    "decision_date": "2025-06-12",
+    "docket_num": "23-1345",
+    "us_cite": null
+  },
+  {
+    "name": "ROYAL CANIN U.S.A., INC. v. WULLSCHLEGER",
+    "year": 2024,
+    "decision_date": "2025-01-15",
+    "docket_num": "23-677",
+    "us_cite": "604 U.S. 22"
+  },
+  {
+    "name": "SEVEN COUNTY INFASTRUCTURE COALITION v. EAGLE COUNTY, COLORADO",
+    "year": 2024,
+    "decision_date": "2025-05-29",
+    "docket_num": "23-975",
+    "us_cite": null
+  },
+  {
+    "name": "SMITH & WESSON BRANDS v. ESTADOS UNIDOS MEXICANOS",
+    "year": 2024,
+    "decision_date": "2025-06-05",
+    "docket_num": "23-1141",
+    "us_cite": null
+  },
+  {
+    "name": "SOTO v. UNITED STATES",
+    "year": 2024,
+    "decision_date": "2025-06-12",
+    "docket_num": "24-320",
+    "us_cite": null
+  },
+  {
+    "name": "TIKTOK, INC. v. GARLAND",
+    "year": 2024,
+    "decision_date": "2025-01-17",
+    "docket_num": "24-656",
+    "us_cite": null
+  },
+  {
+    "name": "TRUMP, PRESIDENT OF THE UNITED STATES v. CASA, INC.",
+    "year": 2024,
+    "decision_date": "2025-06-27",
+    "docket_num": "24A884",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. MILLER",
+    "year": 2024,
+    "decision_date": "2025-03-26",
+    "docket_num": "23-824",
+    "us_cite": null
+  },
+  {
+    "name": "UNITED STATES v. SKRMETTI",
+    "year": 2024,
+    "decision_date": "2025-06-18",
+    "docket_num": "23-477",
+    "us_cite": null
+  },
+  {
+    "name": "VELAZQUEZ v. BONDI",
+    "year": 2024,
+    "decision_date": "2025-04-22",
+    "docket_num": "23-929",
+    "us_cite": null
+  },
+  {
+    "name": "WAETZIG v. HALLIBURTON ENERGY SERVICES",
+    "year": 2024,
+    "decision_date": "2025-02-26",
+    "docket_num": "23-971",
+    "us_cite": null
+  },
+  {
+    "name": "WISCONSIN BELL v. U.S., EX REL. TODD HEATH",
+    "year": 2024,
+    "decision_date": "2025-02-21",
+    "docket_num": "23-1127",
+    "us_cite": null
+  }
+]
